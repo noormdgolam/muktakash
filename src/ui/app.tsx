@@ -1,9 +1,9 @@
 import { useEffect } from 'preact/hooks';
 import { App as Phone } from '@capacitor/app';
-import { StatusBar, Style } from '@capacitor/status-bar';
 import { altAz } from '../core/astro';
 import { Toast, go, icon, useRoute } from './bits';
-import { useStore } from './store';
+import { here, useStore } from './store';
+import { skyTone } from './sky';
 import { SkyNow, Today, Welcome, useNow } from './today';
 import { CardPage, Cards, Deck } from './cards';
 import { EntryPage, Journal, Patterns, Write } from './journal';
@@ -11,7 +11,7 @@ import { Sound } from './sound';
 import { Birth, Chart, SettingsPage, Year, You } from './you';
 import { GuidePage, Library } from './library';
 import { left, stop, usePlayer } from './player';
-import { onPhone } from './native';
+import { frame, onPhone } from './native';
 
 const NAV = [['today', 'Today'], ['cards', 'Cards'], ['journal', 'Journal'], ['sound', 'Sound'], ['you', 'You']] as const;
 const HOME: Record<string, string> = { sky: 'today', library: 'today', guide: 'today', deck: 'cards', card: 'cards', write: 'journal', edit: 'journal', entry: 'journal', patterns: 'journal', birth: 'you', chart: 'you', year: 'you', settings: 'you' };
@@ -45,19 +45,22 @@ export function App() {
   const route = useRoute();
   const now = useNow();
   const { now: playing } = usePlayer();
-  const lat = settings.place?.lat ?? 23, lon = settings.place?.lon ?? -now.getTimezoneOffset() / 4;
-  const night = settings.theme === 'night' || (settings.theme === 'sky' && altAz('Sun', now, lat, lon).altitude < -2);
+  const place = here();
+  const sun = altAz('Sun', now, place.lat, place.lon).altitude;
+  const night = settings.theme === 'night' || (settings.theme === 'sky' && sun < -2);
+  const sky = !settings.started || route === 'today' ? skyTone(sun) : null;
+  const top = sky ? sky.top : night ? '#10212b' : '#eaf2f2', darkSigns = sky ? sky.ink === '#10212b' : !night;
   useEffect(() => {
     document.documentElement.dataset.sky = night ? 'night' : 'day';
-    if (onPhone) StatusBar.setStyle({ style: night ? Style.Dark : Style.Light }).catch(() => {});
   }, [night]);
+  useEffect(() => frame(top, darkSigns), [top, darkSigns]);
   useEffect(() => {
     if (!onPhone) return;
     const h = Phone.addListener('backButton', () => { const r = location.hash.replace(/^#\/?/, ''); if (!r || r === 'today') Phone.minimizeApp(); else if (NAV.some(([k]) => k === r.split('/')[0])) go('today'); else history.back(); });
     return () => { h.then((x) => x.remove()); };
   }, []);
   if (!settings.started) return <><Welcome /><Toast /></>;
-  const top = route.split('/')[0], at = HOME[top] ?? (NAV.some(([k]) => k === top) ? top : 'today');
+  const page = route.split('/')[0], at = HOME[page] ?? (NAV.some(([k]) => k === page) ? page : 'today');
   return (
     <div class={playing ? 'has-player' : ''}>
       <Page route={route} />

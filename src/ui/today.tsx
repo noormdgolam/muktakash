@@ -11,7 +11,7 @@ import numbersText from '../content/numbers.json';
 import affirmations from '../content/affirmations.json';
 import { Sky, MoonIcon } from './sky';
 import { Sure, go, icon, problem, toast } from './bits';
-import { guessPlace, isoDay, localIso, longDay, saveEntry, saveSettings, shortDay, storageProblem, useStore, type City } from './store';
+import { here, isoDay, localIso, longDay, saveEntry, saveSettings, shortDay, storageProblem, useStore } from './store';
 import { CardFace, tarot } from './cards';
 import { findingText } from './journal';
 
@@ -26,15 +26,12 @@ export function useNow(everyMs = 60_000) {
   useEffect(() => { const t = setInterval(() => set(new Date()), everyMs); return () => clearInterval(t); }, []);
   return n;
 }
-const NOWHERE: City = { name: 'the equator', region: '', lat: 0, lon: 0, tz: 'UTC' };
 
 export function Today() {
   const { settings, entries } = useStore();
   const now = useNow();
   const day = isoDay(now);
-  const [guess, setGuess] = useState<City | null>(null);
-  useEffect(() => { if (!settings.place) guessPlace().then(setGuess); }, [settings.place]);
-  const place = settings.place ?? guess ?? { ...NOWHERE, lon: -now.getTimezoneOffset() / 4 };
+  const place = here();
   const sky = useMemo(() => skyToday(now), [day, now.getHours()]);
   const nextFull = useMemo(() => nextPhases(now, 4).filter((p) => /New|Full/.test(p.name))[0], [day]);
   const card = dailyCard(settings.seed, day);
@@ -170,10 +167,11 @@ export function SkyNow() {
 }
 
 export function Welcome() {
+  useStore();
   const [name, setName] = useState('');
   return (
     <main class="screen">
-      <Sky now={new Date()} place={{ ...NOWHERE, lat: 23, lon: -new Date().getTimezoneOffset() / 4 }} bows={5}><h1>Muktakash</h1><p class="where">Bangla for open sky</p></Sky>
+      <Sky now={new Date()} place={here()} bows={5}><h1>Muktakash</h1><p class="where">Bangla for open sky</p></Sky>
       <p class="read gap">Dreams, cards, numbers, the real sky and sound, in one place that belongs to you.</p>
       <ul class="gap2" style={{ display: 'grid', gap: '14px' }}>
         <li><h3>Free, all of it</h3><p class="soft">No account, no adverts, no paid part.</p></li>

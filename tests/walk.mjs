@@ -94,7 +94,9 @@ await p.setInputFiles('input[type=file]', { name: 'backup.json', mimeType: 'appl
 await p.waitForSelector(`text=${many.length} entries are back`);
 await at('journal'); await shot('journal-full');
 await at('patterns'); await shot('patterns');
-if (!(await p.textContent('main')).includes('hard to explain by chance')) bad.push('The planted pattern (1111 after water) was not found');
+const strong = await p.evaluate(() => { const h = [...document.querySelectorAll('h2')].find((x) => x.textContent === 'Hard to explain by chance'); return h ? h.parentElement.textContent : ''; });
+if (!strong.includes('1111 came on the day of a dream with water in it')) bad.push('The planted pattern (1111 after water) was not found: ' + strong.slice(0, 200));
+if (/train|bird|key/.test(strong)) bad.push('A pattern that was not planted was called strong: ' + strong);
 await at('today'); await shot('today-full');
 await at('sound/listen');
 await p.click('.list .item');

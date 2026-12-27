@@ -64,6 +64,7 @@ function run<T>(mode: IDBTransactionMode, f: (s: IDBObjectStore) => IDBRequest<T
 const byTime = (a: Entry, b: Entry) => Date.parse(b.at) - Date.parse(a.at) || Date.parse(b.saved) - Date.parse(a.saved);
 
 export async function boot() {
+  guessPlace();
   try {
     const s = localStorage.getItem(KEY);
     if (s) settings = { ...settings, ...JSON.parse(s) };
@@ -146,8 +147,10 @@ export async function findCity(q: string): Promise<City[]> {
   }
   return [...a, ...b].slice(0, 12);
 }
-/** The largest city in the phone's own time zone: a fair first guess for the sky, no location permission needed. */
-export async function guessPlace(): Promise<City | null> {
+/** Whose sky to show: the town the person chose, else the largest one in the phone's time zone (no location permission needed), else the equator. */
+let guess: City | null = null;
+export const here = (): City => settings.place ?? guess ?? { name: 'the equator', region: '', lat: 0, lon: -new Date().getTimezoneOffset() / 4, tz: 'UTC' };
+async function guessPlace() {
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  try { return (await cities()).find((c) => c.tz === tz) ?? null; } catch { return null; }
+  try { guess = (await cities()).find((c) => c.tz === tz) ?? null; changed(); } catch { /* the equator will do */ }
 }

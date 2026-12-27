@@ -2,6 +2,7 @@ import { Capacitor, registerPlugin, CapacitorHttp } from '@capacitor/core';
 import { Directory, Encoding, Filesystem } from '@capacitor/filesystem';
 import { Share } from '@capacitor/share';
 import { LocalNotifications } from '@capacitor/local-notifications';
+import { StatusBar, Style } from '@capacitor/status-bar';
 
 export const onPhone = Capacitor.isNativePlatform();
 
@@ -10,6 +11,14 @@ const Keeper = registerPlugin<{ start(o: { title: string }): Promise<void>; stop
 export const keepPlaying = (title: string) => { if (onPhone) Keeper.start({ title }).catch(() => {}); };
 export const letGo = () => { if (onPhone) Keeper.stop().catch(() => {}); };
 export const onStopTapped = (f: () => void) => { if (onPhone) Keeper.addListener('stop', f).catch(() => {}); };
+
+const Frame = registerPlugin<{ paint(o: { color: string }): Promise<void> }>('Frame');
+/** Colour behind the status bar, and dark or light signs on it. */
+export function frame(color: string, darkSigns: boolean) {
+  if (!onPhone) return;
+  Frame.paint({ color }).catch(() => {});
+  StatusBar.setStyle({ style: darkSigns ? Style.Light : Style.Dark }).catch(() => {});
+}
 
 const toBase64 = (b: Blob) => new Promise<string>((ok, no) => {
   const r = new FileReader();

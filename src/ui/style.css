@@ -45,8 +45,8 @@ h3 { font-weight: 620; font-size: 18px; line-height: 1.3; }
 .sky text { font: 500 10px var(--ui); }
 
 /* the thread */
-.thread { position: relative; padding-left: 30px; }
-.thread::before { content: ''; position: absolute; left: 7px; top: 0; bottom: 0; border-left: 1.5px solid var(--thread); opacity: .55; }
+.thread { --x: calc(min(100vw, 680px) * .0705 - var(--pad)); position: relative; padding-left: calc(var(--x) + 22px); }
+.thread::before { content: ''; position: absolute; left: calc(var(--x) - .75px); top: 0; bottom: 0; border-left: 1.5px solid var(--thread); opacity: .55; }
 .knot { position: relative; padding: 30px 0 6px; }
 .knot::before, .knot::after { content: ''; position: absolute; top: 37px; width: 9px; height: 13px; background: var(--bow, var(--kite)); }
 .knot::before { left: -31px; clip-path: polygon(0 0, 100% 50%, 0 100%); }
@@ -70,7 +70,7 @@ h3 { font-weight: 620; font-size: 18px; line-height: 1.3; }
 .chip[aria-pressed='true'], .chip[aria-selected='true'] { background: var(--ink); color: var(--paper); }
 
 /* fields */
-label.field { display: block; margin-top: 18px; font-weight: 600; }
+.field { display: block; margin-top: 18px; font-weight: 600; }
 .field > span.help { display: block; font-weight: 400; color: var(--soft); font-size: 15px; }
 .input { display: block; width: 100%; margin-top: 6px; min-height: 50px; padding: 11px 13px; border: 1.5px solid var(--soft); border-radius: 8px; background: var(--raised); font-weight: 400; }
 textarea.input { min-height: 190px; font: 400 18px/1.6 var(--read); resize: vertical; }
