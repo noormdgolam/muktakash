@@ -1,0 +1,332 @@
+[
+  {
+    "id": "solfeggio-174",
+    "group": "solfeggio",
+    "name": "174 Hz",
+    "hz": 174,
+    "band": null,
+    "said": "Some listeners use this low note in the modern solfeggio set as a cue to settle in and notice their surroundings.",
+    "known": "The nine pitches belong to a modern listening practice. Medieval singers used syllables to learn the relationships between notes. Those syllables left you free to start at different pitches."
+  },
+  {
+    "id": "solfeggio-285",
+    "group": "solfeggio",
+    "name": "285 Hz",
+    "hz": 285,
+    "band": null,
+    "said": "Renewal is one theme attached to this pitch. You might think of a familiar activity you would enjoy taking up again.",
+    "known": "The six numbers first associated with Joseph Puleo's account leave out 285. You find it in the expanded nine, between 174 and 396, exactly 111 Hz from either neighbor."
+  },
+  {
+    "id": "solfeggio-396",
+    "group": "solfeggio",
+    "name": "396 Hz",
+    "hz": 396,
+    "band": null,
+    "said": "In modern solfeggio practice, people sometimes pair this note with letting go of guilt. You can choose whether that theme fits.",
+    "known": "Joseph Puleo's account traces his interest in these numbers to the 1970s. A book he coauthored in 1999 presented six frequencies, starting with 396 Hz. That history places the list in modern times."
+  },
+  {
+    "id": "solfeggio-417",
+    "group": "solfeggio",
+    "name": "417 Hz",
+    "hz": 417,
+    "band": null,
+    "said": "People who associate this tone with change sometimes use it to mark a transition, like the end of a workday.",
+    "known": "You can hear how close this pitch sits to the previous one by alternating them. The difference is 21 Hz. The idea of change comes from the listening tradition."
+  },
+  {
+    "id": "solfeggio-528",
+    "group": "solfeggio",
+    "name": "528 Hz",
+    "hz": 528,
+    "band": null,
+    "said": "Love is a popular theme for this note among solfeggio listeners. You might bring someone you care about to mind.",
+    "known": "A tone at 528 Hz completes 528 cycles each second. Halving that rate gives you 264 Hz, one octave lower. Neither number measures the affection you feel."
+  },
+  {
+    "id": "solfeggio-639",
+    "group": "solfeggio",
+    "name": "639 Hz",
+    "hz": 639,
+    "band": null,
+    "said": "Some people choose this pitch for reflection on relationships, perhaps thinking about a conversation in which they felt especially close to someone.",
+    "known": "The gap from 528 to 639 Hz equals the gap from 417 to 528 Hz. You hear different musical intervals because pitch intervals follow ratios between frequencies."
+  },
+  {
+    "id": "solfeggio-741",
+    "group": "solfeggio",
+    "name": "741 Hz",
+    "hz": 741,
+    "band": null,
+    "said": "One modern association with this tone is expressing yourself. You could listen with a thought you have been trying to put into words.",
+    "known": "Try putting the digits of 417 in a different order and you can make 741. This pattern belongs to the way we write the numbers in hertz. Sound carries no digits."
+  },
+  {
+    "id": "solfeggio-852",
+    "group": "solfeggio",
+    "name": "852 Hz",
+    "hz": 852,
+    "band": null,
+    "said": "Listeners sometimes connect this note with intuition. You might take a moment to notice your first impression before you name the pitch.",
+    "known": "If you play 426 Hz and then double the frequency, you reach 852 Hz. That octave relationship is measurable. How much weight you give a first impression is a separate question."
+  },
+  {
+    "id": "solfeggio-963",
+    "group": "solfeggio",
+    "name": "963 Hz",
+    "hz": 963,
+    "band": null,
+    "said": "The highest note in this collection carries a theme of unity for some listeners. What makes you feel part of a group?",
+    "known": "The expanded list ends here, above the six pitches in the 1999 account. You can measure the rate of the tone with a microphone. A sense of belonging is personal."
+  },
+  {
+    "id": "schumann-1",
+    "group": "schumann",
+    "name": "First Schumann resonance",
+    "hz": 7.83,
+    "band": null,
+    "said": "You may hear people call this the heartbeat of Earth. The nickname offers a way to picture a repeating pattern around the planet.",
+    "known": "Lightning excites electromagnetic waves in the space between Earth's surface and the ionosphere. The lowest Schumann resonance peaks near 7.83 Hz. A speaker moves air, so you hear a different physical phenomenon."
+  },
+  {
+    "id": "schumann-2",
+    "group": "schumann",
+    "name": "Second Schumann resonance",
+    "hz": 14.3,
+    "band": null,
+    "said": "In listening exercises based on Schumann resonances, you may encounter this number as a quicker pulse to compare with the first.",
+    "known": "The second peak in measurements of Earth's electromagnetic field is near 14.3 Hz. If you double 7.83, you get 15.66. The second peak falls below twice the first rate."
+  },
+  {
+    "id": "schumann-3",
+    "group": "schumann",
+    "name": "Third Schumann resonance",
+    "hz": 20.8,
+    "band": null,
+    "said": "Some sound makers borrow this rate for a flutter in a higher tone. Listen for the distinction between the flutter and the pitch.",
+    "known": "Around 20.8 cycles per second, instruments can pick up another electromagnetic resonance driven by lightning. Pulsing an audible tone at that rate gives you a sound illustration of the timing."
+  },
+  {
+    "id": "schumann-4",
+    "group": "schumann",
+    "name": "Fourth Schumann resonance",
+    "hz": 27.3,
+    "band": null,
+    "said": "A sound interpretation might invite you to follow this faster rhythm as part of an imagined piece of music made by the atmosphere.",
+    "known": "Near 27.3 Hz you find a fourth broad peak in electromagnetic measurements. Its exact position can vary with conditions in the ionosphere, an electrically charged region of the upper atmosphere."
+  },
+  {
+    "id": "schumann-5",
+    "group": "schumann",
+    "name": "Fifth Schumann resonance",
+    "hz": 33.8,
+    "band": null,
+    "said": "In a musical arrangement of these five rates, you might hear the last one presented as a very low bass note.",
+    "known": "An acoustic tone at 33.8 Hz shares a cycle rate with an approximate Schumann peak. To observe the natural signal itself, researchers measure electric or magnetic fields instead of air pressure."
+  },
+  {
+    "id": "delta",
+    "group": "brainwave",
+    "name": "Delta",
+    "hz": 2,
+    "band": [
+      0.5,
+      4
+    ],
+    "said": "Recordings labeled delta often invite you to imagine deep sleep as you listen to a slow, regular rise and fall in volume.",
+    "known": "Delta describes slow electrical activity seen in an electroencephalogram, or EEG, including during deep sleep. Here 2 Hz is one example within a band whose precise boundaries vary by convention."
+  },
+  {
+    "id": "theta",
+    "group": "brainwave",
+    "name": "Theta",
+    "hz": 6,
+    "band": [
+      4,
+      8
+    ],
+    "said": "You might see theta used as a label for music intended to accompany daydreaming or the quiet stretch before sleep.",
+    "known": "Theta rhythms can appear on an EEG during drowsiness. A sound pulsing six times a second gives you one rate in this range. You would need an EEG to see which rhythms were present as you listened."
+  },
+  {
+    "id": "alpha",
+    "group": "brainwave",
+    "name": "Alpha",
+    "hz": 10,
+    "band": [
+      8,
+      13
+    ],
+    "said": "Some makers of listening tracks pair an alpha beat with a pause in your day, often describing the mood as relaxed alertness.",
+    "known": "With eyes closed during quiet wakefulness, many people show a prominent alpha rhythm over the back of the head. Hearing ten pulses each second gives you no measurement of that activity."
+  },
+  {
+    "id": "beta",
+    "group": "brainwave",
+    "name": "Beta",
+    "hz": 20,
+    "band": [
+      13,
+      30
+    ],
+    "said": "A track made for studying might carry a beta label. Its maker may suggest using the quick pulse while you work on a task.",
+    "known": "Beta is a range of relatively fast EEG activity that can occur while you are awake. Several bands can appear together, so a single frequency cannot serve as a score for attention."
+  },
+  {
+    "id": "gamma",
+    "group": "brainwave",
+    "name": "Gamma",
+    "hz": 40,
+    "band": [
+      30,
+      100
+    ],
+    "said": "Some listening guides associate gamma with intense concentration. You may encounter the number forty as a suggested rhythm for a focused session.",
+    "known": "Researchers use gamma for fast electrical rhythms, with different upper limits across studies. Muscle activity can also contribute to a scalp recording in this range. You need more than a rate to identify the source."
+  },
+  {
+    "id": "earth-day",
+    "group": "planet",
+    "name": "Earth day",
+    "hz": 194.18,
+    "band": null,
+    "said": "Hans Cousto's system turns the length of an average solar day into a musical pitch. You can imagine a whole day passing in one cycle.",
+    "known": "Start with one cycle in 86,400 seconds. Double its frequency 24 times and you get about 194.18 Hz. Each doubling raises the pitch by one octave in this calculation."
+  },
+  {
+    "id": "earth-year",
+    "group": "planet",
+    "name": "Earth year",
+    "hz": 136.1,
+    "band": null,
+    "said": "Cousto gives the yearly cycle a lower note than the daily one in his chosen octaves. You might picture the seasons turning.",
+    "known": "A year takes roughly 365.24 days. Doubling its cycle rate 32 times brings you close to 136.1 Hz. Choosing another octave would give a different pitch for the same year."
+  },
+  {
+    "id": "synodic-moon",
+    "group": "planet",
+    "name": "Moon phase cycle",
+    "hz": 210.42,
+    "band": null,
+    "said": "For this note Cousto follows the Moon from one new moon to the next. You might picture the changing shape of the lit portion.",
+    "known": "A synodic month averages about 29.53 days. It takes longer than one orbit relative to distant stars because Earth also moves around the Sun. The pitch represents the average phase cycle."
+  },
+  {
+    "id": "mercury",
+    "group": "planet",
+    "name": "Mercury",
+    "hz": 141.27,
+    "band": null,
+    "said": "In Cousto's musical arrangement, Mercury contributes a note based on its short year. You can compare its place with Earth's year tone.",
+    "known": "Mercury orbits the Sun in about 88 Earth days. The calculation takes one cycle per orbit and doubles that rate repeatedly. The resulting note is a musical representation of orbital motion."
+  },
+  {
+    "id": "venus",
+    "group": "planet",
+    "name": "Venus",
+    "hz": 221.23,
+    "band": null,
+    "said": "Cousto places Venus near the top of this group of pitches. You might listen to how close it sounds to an A.",
+    "known": "The period behind this note is Venus's orbit of roughly 225 Earth days. Its slow spin has a different period. An A one octave below 440 Hz sits at 220 Hz."
+  },
+  {
+    "id": "mars",
+    "group": "planet",
+    "name": "Mars",
+    "hz": 144.72,
+    "band": null,
+    "said": "You can hear Mars as a near neighbor of Mercury in Cousto's choice of octaves, even though their years differ greatly in length.",
+    "known": "One trip around the Sun takes Mars about 687 Earth days. Using more octave steps for Mars than for Mercury brings the two calculated frequencies within four hertz of each other."
+  },
+  {
+    "id": "jupiter",
+    "group": "planet",
+    "name": "Jupiter",
+    "hz": 183.58,
+    "band": null,
+    "said": "This pitch lets you imagine Jupiter's long trip around the Sun at a musical pace, following the same doubling rule Cousto uses for Earth.",
+    "known": "Jupiter takes nearly twelve Earth years to complete an orbit. A tone generator can repeat a waveform about 184 times a second to illustrate the scaled rate. No microphone on Jupiter supplied this note."
+  },
+  {
+    "id": "saturn",
+    "group": "planet",
+    "name": "Saturn",
+    "hz": 147.85,
+    "band": null,
+    "said": "For Saturn, Cousto chose a pitch close to the one he gives Mars. Listen for the small step up between them.",
+    "known": "Saturn completes an orbit in about 29.5 Earth years. Its rings contain particles with many different orbital periods. The number here comes from the planet's journey around the Sun."
+  },
+  {
+    "id": "uranus",
+    "group": "planet",
+    "name": "Uranus",
+    "hz": 207.36,
+    "band": null,
+    "said": "In this system you can compare a note for Uranus with the nearby Moon tone, bringing two very different spans of time together.",
+    "known": "A year on Uranus lasts about 84 Earth years. Moving the rate up by octaves preserves a mathematical relationship with that period while putting the result within hearing range."
+  },
+  {
+    "id": "neptune",
+    "group": "planet",
+    "name": "Neptune",
+    "hz": 211.44,
+    "band": null,
+    "said": "Cousto's Neptune pitch gives you a close companion to the Moon phase note. Together they offer a chance to listen for slow beats.",
+    "known": "Neptune's orbit takes about 165 Earth years. The two listed tones differ by 1.02 Hz. Played together as pure tones of similar strength, they produce roughly one beat per second."
+  },
+  {
+    "id": "pluto",
+    "group": "planet",
+    "name": "Pluto",
+    "hz": 140.25,
+    "band": null,
+    "said": "Pluto rounds out this selection from Cousto's tables. You could try listening for the tiny step between this pitch and Mercury's.",
+    "known": "Pluto is a dwarf planet with an orbital period of about 248 Earth years. The listed pitch depends on the period used in the table and the chosen number of doublings."
+  },
+  {
+    "id": "a440",
+    "group": "history",
+    "name": "A at 440 Hz",
+    "hz": 440,
+    "band": null,
+    "said": "When musicians agree to tune to 440, they give you a shared reference for the A above middle C before they play together.",
+    "known": "An international conference in London recommended 440 Hz in 1939. It became an international standard for musical pitch. Ensembles can still choose a slightly higher or lower reference for a performance."
+  },
+  {
+    "id": "a432",
+    "group": "history",
+    "name": "A at 432 Hz",
+    "hz": 432,
+    "band": null,
+    "said": "Some listeners describe this lower tuning as warm. You might hear a difference more clearly by comparing the same passage at both settings.",
+    "known": "In 1884 Giuseppe Verdi expressed support for 432 Hz in a debate over concert pitch. Lowering the reference from 440 to 432 moves every note down by about 32 cents if you keep the intervals."
+  },
+  {
+    "id": "a435",
+    "group": "history",
+    "name": "A at 435 Hz",
+    "hz": 435,
+    "band": null,
+    "said": "Supporters of a common pitch wanted musicians to be able to travel between venues and find the same tuning reference waiting for them.",
+    "known": "France established a reference of 435 Hz in 1859. If you compare that A with today's common 440 Hz reference, the older one completes five fewer cycles each second."
+  },
+  {
+    "id": "a415",
+    "group": "history",
+    "name": "A at 415 Hz",
+    "hz": 415,
+    "band": null,
+    "said": "When you see 415 listed for a concert of Baroque music, the players are telling you they have agreed on a low reference pitch.",
+    "known": "Many modern early music groups use 415 Hz, about one equal-tempered semitone below 440. Historical pitch varied among cities and venues. You cannot infer a single tuning for an entire era."
+  },
+  {
+    "id": "rife",
+    "group": "history",
+    "name": "Rife",
+    "hz": 0,
+    "band": null,
+    "said": "In the 1930s, Royal Raymond Rife promoted the idea that particular radio frequencies could destroy organisms he believed were responsible for disease.",
+    "known": "Reliable evidence never confirmed those treatment claims. Sellers of devices marketed under Rife's name have been convicted of health fraud. The zero you see here marks a history entry with no tone to play."
+  }
+]

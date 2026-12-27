@@ -1,0 +1,27 @@
+[
+  {
+    "type": "conjunction",
+    "angle": 0,
+    "text": "In astrology tradition, a conjunction blends two planets at the same degree, pooling their habits together until neither voice acts completely alone."
+  },
+  {
+    "type": "sextile",
+    "angle": 60,
+    "text": "A sextile places two planets sixty degrees apart, offering a quiet opening that works smoothly once you choose to lean in and try."
+  },
+  {
+    "type": "square",
+    "angle": 90,
+    "text": "Ninety degrees apart, a square creates crisp friction between two needs, nudging you off the fence to find a practical solution."
+  },
+  {
+    "type": "trine",
+    "angle": 120,
+    "text": "Astrology views a trine at one hundred twenty degrees as easy cooperation, where two energies share rhythm smoothly without forcing extra effort."
+  },
+  {
+    "type": "opposition",
+    "angle": 180,
+    "text": "Across the wheel at one hundred eighty degrees, an opposition asks you to balance two opposite pulls without ignoring either end."
+  }
+]

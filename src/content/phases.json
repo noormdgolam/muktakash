@@ -1,0 +1,42 @@
+[
+  {
+    "name": "New Moon",
+    "text": "Sun and Moon align on the same side of the sky, leaving the lunar disk dark from Earth. In many traditions, a New Moon marks quiet beginnings, resetting a clean notebook page, and noticing what feels ready to sprout slowly without noise.",
+    "prompt": "What quiet intention feels honest enough to plant without announcing it to anyone yet?"
+  },
+  {
+    "name": "Waxing Crescent",
+    "text": "A thin silver arc reappears just after sunset, growing brighter each evening. As light returns, early curiosity begins turning into small concrete steps. Testing one modest habit before judging results lets fragile momentum settle steadily into your ordinary routine.",
+    "prompt": "What small, manageable first step can you take toward something you care about this week?"
+  },
+  {
+    "name": "First Quarter",
+    "text": "Half the Moon shines lit against the afternoon and evening sky, marking the first brisk turning point of the cycle. Practical questions or small obstacles often surface around now, asking you to adjust your grip and keep moving forward deliberately.",
+    "prompt": "Where does a current plan need one practical adjustment to keep moving cleanly?"
+  },
+  {
+    "name": "Waxing Gibbous",
+    "text": "More than half the disk glows bright as the Moon swells toward full illumination. In reflective traditions, this phase favors refining details, trimming distractions, and staying patient while steady work ripens rather than tearing up your plan right before harvest.",
+    "prompt": "What small detail in your ongoing work would benefit from patient polishing right now?"
+  },
+  {
+    "name": "Full Moon",
+    "text": "Earth sits neatly between Sun and Moon, lighting the whole face from sunset until dawn. Bright nights often bring feelings, conversations, or outcomes clearly into view. Pausing to notice what has come to fullness helps you celebrate and release cleanly.",
+    "prompt": "What has grown clear or full in your life lately that deserves honest recognition?"
+  },
+  {
+    "name": "Waning Gibbous",
+    "text": "Light begins receding gently along one edge as the Moon rises later into the night. After fullness, this stretch invites sharing what you learned, offering quiet thanks, and letting urgency cool down into ordinary steadiness.",
+    "prompt": "What recent lesson or small piece of good fortune feels ready to share with someone else?"
+  },
+  {
+    "name": "Last Quarter",
+    "text": "Half-lit again in the morning sky, the waning Moon reaches another clear hinge point. Sorting what worked from what weighed you down makes room ahead. Setting down one finished obligation clears space before the cycle turns dark again.",
+    "prompt": "What habit, worry, or unfinished clutter are you ready to lay down cleanly this week?"
+  },
+  {
+    "name": "Waning Crescent",
+    "text": "Only a delicate sliver gleams just before sunrise as the monthly cycle winds gently down. In traditional sky-watching, these quiet days favor rest, unhurried sleep, tying up loose threads, and leaving the next chapter open until darkness returns.",
+    "prompt": "What would help your mind and body rest more deeply before a fresh cycle starts?"
+  }
+]

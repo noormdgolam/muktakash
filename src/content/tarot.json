@@ -1,0 +1,782 @@
+[
+  {
+    "id": 0,
+    "name": "The Fool",
+    "suit": null,
+    "keywords": ["beginnings", "trust", "curiosity"],
+    "upright": "In tarot tradition, this card marks the moment before a first step, when your hands are light and the path ahead is still open. You may be standing near something unfamiliar without a finished plan. Letting yourself wonder what comes next, rather than demanding certainty first, gives new ground room to meet you.",
+    "reversed": "When reversed, the same openness can feel like hesitation or a rush taken without looking at your footing. You might be holding back out of fear of looking foolish, or stepping forward before checking what you actually need. A quiet pause helps you notice the edge.",
+    "question": "Where in your life are you ready to begin without needing all the answers first?",
+    "picture": "A young traveler in bright clothes steps toward a cliff edge with a white rose in one hand, a small bundle over one shoulder, and a small white dog leaping at their heels."
+  },
+  {
+    "id": 1,
+    "name": "The Magician",
+    "suit": null,
+    "keywords": ["skill", "focus", "initiative"],
+    "upright": "Notice how much is already sitting within reach on your table. In tarot tradition, this card points to practical focus, clear speech, and turning an idea into a deliberate action. You do not have to wait for better tools to start shaping what matters to you today, one steady choice at a time.",
+    "reversed": "Reversed, your attention may be scattered across too many half-built plans, or your confidence may feel thin. Sometimes this card reflects second-guessing your own abilities, or talking around a task instead of starting it. Gathering one simple tool and using it well can steady your focus.",
+    "question": "Which skill or resource in front of you is ready to be put to honest use?",
+    "picture": "A robed figure stands behind a table holding a wand, cup, sword, and pentacle, pointing one hand toward the sky and the other toward the earth beneath an infinity sign."
+  },
+  {
+    "id": 2,
+    "name": "The High Priestess",
+    "suit": null,
+    "keywords": ["stillness", "intuition", "patience"],
+    "upright": "Quiet attention often hears what hurried conversation misses. In tarot tradition, this card invites you to sit with what is unspoken and let a situation settle before you act. Your own sense of what feels true does not always need a loud argument behind it. Give yourself room to listen inward first.",
+    "reversed": "When reversed, noise from outside opinions may be drowning out your quieter judgment. You could be ignoring a hunch you already noticed, or keeping something hidden when a plain conversation would clear the air. Stepping away from constant advice helps you hear your own mind again.",
+    "question": "What quiet truth have you already noticed that asks for a little more stillness?",
+    "picture": "A crowned woman sits between one black pillar and one white pillar before a veil patterned with pomegranates, holding a scroll marked Tora and resting one foot on a crescent moon."
+  },
+  {
+    "id": 3,
+    "name": "The Empress",
+    "suit": null,
+    "keywords": ["nurture", "growth", "comfort"],
+    "upright": "Care given steadily tends to show up in small, living ways. In tarot tradition, this card speaks of warmth, sensory ease, and patience with things that take time to ripen. Whether you are tending a project, a home, or your own tired body, choosing kindness and ordinary nourishment brings quiet strength.",
+    "reversed": "Reversed, you may be pouring care into everyone around you while leaving very little for yourself. It can also point to creative fatigue, when nothing seems to sprout no matter how hard you push. Returning to simple rest, fresh air, and unhurried routines helps restore your energy.",
+    "question": "What needs patient care and gentler pacing in your days right now?",
+    "picture": "A woman wearing a crown of twelve stars reclines on plush cushions in a lush garden beside ripe wheat and a flowing stream, holding a scepter beside a heart-shaped shield."
+  },
+  {
+    "id": 4,
+    "name": "The Emperor",
+    "suit": null,
+    "keywords": ["structure", "boundaries", "steadiness"],
+    "upright": "Clear walls and simple agreements can make daily life feel safer and less tiring. In tarot tradition, this card points to steady leadership, grounded planning, and standing calmly by your commitments. Rather than forcing outcomes, you can build a reliable framework that supports both your own work and the people who rely on you.",
+    "reversed": "When reversed, structure can harden into stubbornness, or leave you feeling worn down by trying to control every detail. It can also highlight a missing boundary that keeps draining your time. Checking where you need firmer limits, or softer rules, helps restore practical balance.",
+    "question": "Where would one clear boundary or dependable routine make your week steadier?",
+    "picture": "A bearded ruler in armor and red robes sits on a stone throne carved with ram heads against bare mountains, holding an ankh scepter in one hand and an orb in the other."
+  },
+  {
+    "id": 5,
+    "name": "The Hierophant",
+    "suit": null,
+    "keywords": ["tradition", "study", "counsel"],
+    "upright": "Shared customs and older teachers often carry lessons shaped by many hands before ours. In tarot tradition, this card touches on mentorship, community values, and learning a craft from the ground up. Looking at what a trusted practice has already tested can help you decide which parts genuinely fit your own values.",
+    "reversed": "Reversed, inherited rules may feel too narrow for the questions you are asking now. You might be chafing against expectations that no longer match your life, or wanting a more personal way to learn. Keeping what serves you and setting down empty habit is an honest choice.",
+    "question": "Which shared tradition supports you, and which habit are you simply repeating out of duty?",
+    "picture": "A robed religious figure wearing a triple crown sits between two stone pillars raising two fingers in blessing while two kneeling figures look up before a pair of crossed keys."
+  },
+  {
+    "id": 6,
+    "name": "The Lovers",
+    "suit": null,
+    "keywords": ["choice", "kinship", "alignment"],
+    "upright": "At heart, this card is about choosing with your eyes open and your values clear. In tarot tradition, it speaks both to deep closeness with another person and to an inner agreement with yourself. Notice where your actions match what you genuinely care about, because undivided attention makes every bond steadier.",
+    "reversed": "When reversed, a decision may feel split down the middle, leaving you pulled between two loyalties or avoiding a needed talk. Tension in a close relationship can also show up when expectations go unstated. Naming what matters most to you is a solid place to begin.",
+    "question": "What choice in front of you asks for your wholehearted honesty right now?",
+    "picture": "A naked man and woman stand in a garden beneath a bright winged angel emerging from clouds, with a tree of apples behind her and a tree of flames behind him."
+  },
+  {
+    "id": 7,
+    "name": "The Chariot",
+    "suit": null,
+    "keywords": ["direction", "resolve", "momentum"],
+    "upright": "Moving forward well often means holding two competing impulses in the same pair of hands. In tarot tradition, this card points to determination, self-discipline, and keeping your eyes on a chosen destination. Even if your feelings pull in opposite ways, calm steering keeps your energy aimed where you actually want to go.",
+    "reversed": "Reversed, your drive may feel stalled, or you may be pushing hard without checking if the road still makes sense. Frustration grows fast when effort outpaces direction. Slowing down long enough to pick one clear priority helps you regain your footing.",
+    "question": "What direction deserves your steady focus even while small distractions tug at the reins?",
+    "picture": "A crowned driver in armor stands inside a stone chariot under a starry canopy drawn by one black sphinx and one white sphinx outside a walled city."
+  },
+  {
+    "id": 8,
+    "name": "Strength",
+    "suit": null,
+    "keywords": ["gentleness", "courage", "endurance"],
+    "upright": "Real steadiness rarely needs to shout or force its way through the room. In tarot tradition, Strength pairs quiet patience with fierce honesty, showing that calm presence can meet raw emotion without shutting it down. Trusting your own resilience lets you stay present through difficult moments without hardening your heart.",
+    "reversed": "When reversed, tiredness or self-doubt can leave you feeling shorter-tempered or strangely fragile. You might be fighting your own feelings instead of listening to what they are trying to flag. Treating yourself with the same patience you offer a friend helps steady your breath.",
+    "question": "How might gentle patience serve you better than brute effort in this situation?",
+    "picture": "A woman in a white gown with a flower garland and an infinity symbol above her head gently closes the jaws of a golden lion on a grassy plain."
+  },
+  {
+    "id": 9,
+    "name": "The Hermit",
+    "suit": null,
+    "keywords": ["solitude", "reflection", "wisdom"],
+    "upright": "Stepping back from the crowd for an evening can clear fog that busy weeks build up. In tarot tradition, this card honors deliberate solitude, honest self-examination, and carrying your own small lamp one step at a time. You do not need to see the whole valley to take the next true step.",
+    "reversed": "Reversed, healthy quiet can tip into isolation, or into avoiding people who care about you. Alternatively, you may be filling every spare hour with noise so you will not have to think. Finding a small balance between private reflection and warm company can help.",
+    "question": "What becomes clearer when you step away from other voices for a quiet hour?",
+    "picture": "An older bearded figure in a gray cloak stands alone on a snowy mountain peak, leaning on a staff and holding up a lantern containing a glowing six-pointed star."
+  },
+  {
+    "id": 10,
+    "name": "Wheel of Fortune",
+    "suit": null,
+    "keywords": ["cycles", "change", "timing"],
+    "upright": "Seasons turn whether we feel ready for them or not, bringing fresh openings alongside unfamiliar tasks. In tarot tradition, this card reminds you that no single mood or circumstance stays fixed forever. Paying attention to what is shifting around you lets you respond with grace instead of fighting the weather.",
+    "reversed": "When reversed, sudden turns can feel jarring, or you may feel stuck waiting for an old pattern to end. Resisting change often makes a transition heavier than it needs to be. Looking for one small piece you can steer today restores some calm.",
+    "question": "What cycle in your life seems to be turning right now, and how can you meet it steadily?",
+    "picture": "A large wheel inscribed with letters and alchemical symbols floats in the sky surrounded by four winged creatures reading books in the clouds, with a sphinx atop the rim."
+  },
+  {
+    "id": 11,
+    "name": "Justice",
+    "suit": null,
+    "keywords": ["fairness", "clarity", "accountability"],
+    "upright": "Weighing things honestly asks for cool eyes and an open mind, especially when feelings run high. In tarot tradition, Justice stands for fairness, clear cause and effect, and owning your share of a choice. Looking squarely at the facts helps you make a clean decision you can stand behind later.",
+    "reversed": "Reversed, you may notice a lopsided arrangement, harsh self-criticism, or an uncomfortable truth being brushed under the rug. It can also signal hesitation to own a mistake or ask for fair treatment. Taking a calm look at both sides restores honest footing.",
+    "question": "Where would plain honesty with yourself or someone else bring things back into balance?",
+    "picture": "A crowned figure in a red robe sits between two stone pillars in front of a purple veil, holding an upright sword in the right hand and balanced scales in the left."
+  },
+  {
+    "id": 12,
+    "name": "The Hanged Man",
+    "suit": null,
+    "keywords": ["pause", "perspective", "surrender"],
+    "upright": "Sometimes pushing harder only tightens the knot. In tarot tradition, this card points to a deliberate pause, letting go of a stale expectation, and looking at a familiar problem upside down. When a plan stalls for a while, that stillness can reveal an angle you walked right past earlier.",
+    "reversed": "When reversed, waiting can start to feel like pointless delay rather than useful reflection. You might be clinging to a sacrifice nobody asked for, or stalling out of habit after the lesson is already clear. Asking what one practical step breaks the stalemate can help.",
+    "question": "What might look different if you stopped forcing this issue and viewed it from another angle?",
+    "picture": "A calm figure with a golden halo hangs upside down by one ankle from a living wooden crossbeam, hands tucked behind the back and the free leg bent."
+  },
+  {
+    "id": 13,
+    "name": "Death",
+    "suit": null,
+    "keywords": ["ending", "transition", "renewal"],
+    "upright": "Every real chapter asks us to set something down when its work is finished. In tarot tradition, this card marks a clean ending, a natural clearing away of old habits, roles, or routines that no longer fit. Letting go is rarely easy, yet open space is what allows new growth to breathe.",
+    "reversed": "Reversed, you may be holding tightly onto a routine or situation that already feels finished inside. Fear of change can keep old clutter piled up long after its season passed. Naming one small thing you are ready to release makes the shift less daunting.",
+    "question": "What chapter or habit has quietly run its course and is ready to be set down?",
+    "picture": "A skeleton in dark armor rides a white horse carrying a black banner with a white flower while figures kneel and a golden sun rises between two distant towers."
+  },
+  {
+    "id": 14,
+    "name": "Temperance",
+    "suit": null,
+    "keywords": ["balance", "patience", "blending"],
+    "upright": "Steady healing and good daily work rarely happen at rigid extremes. In tarot tradition, Temperance invites you to blend effort with genuine rest, and strong feeling with cool patience, testing the mix gently as you go. Small daily adjustments often carry you farther than dramatic swings ever could.",
+    "reversed": "When reversed, your pace may feel out of kilter, swinging between overdoing things and burning out. Impatience with slow progress can also tempt you to rush a process that needs time. Checking which part of your day feels stretched too thin points toward balance.",
+    "question": "Which two parts of your life are asking for a calmer, more patient blend right now?",
+    "picture": "A winged angel stands with one foot in a stream and one on the bank, pouring water smoothly back and forth between two golden cups beside blooming irises."
+  },
+  {
+    "id": 15,
+    "name": "The Devil",
+    "suit": null,
+    "keywords": ["attachment", "habit", "awareness"],
+    "upright": "It is easy to mistake a familiar habit or craving for something that owns us. In tarot tradition, this card shines a light on attachments, unspoken bargains, and the stories we tell ourselves about being trapped. Noticing how loose the chain really is can be the first quiet step toward freedom.",
+    "reversed": "Reversed, you may already be seeing through an old pattern and starting to loosen its grip. That realization can bring relief alongside awkwardness as you untangle yourself. Recognizing your own agency helps you step away from compromises that drain you.",
+    "question": "Where are you treating a familiar habit or fear as stronger than your own choice?",
+    "picture": "A horned winged figure perches on a stone block above a naked man and woman loosely chained by the neck, raising one hand while holding a downward torch in the other."
+  },
+  {
+    "id": 16,
+    "name": "The Tower",
+    "suit": null,
+    "keywords": ["upheaval", "truth", "clearing"],
+    "upright": "Sometimes an assumption built on shaky ground gives way all at once, leaving the air surprisingly clear afterward. In tarot tradition, this card reflects sudden disruption that strips away pretense and shows what actually holds. Even unsettling shake-ups can free you from maintaining something that was never sturdy.",
+    "reversed": "When reversed, you may sense a crack in the foundation and keep propping it up just to avoid disruption. A smaller wake-up call might be nudging you to change course before pressure builds further. Facing one uncomfortable fact early often softens the landing.",
+    "question": "What fragile expectation is already asking to be rebuilt on more honest ground?",
+    "picture": "A bolt of lightning strikes the golden crown off a tall stone tower on a rocky peak as flames burst from windows and two figures fall into dark clouds."
+  },
+  {
+    "id": 17,
+    "name": "The Star",
+    "suit": null,
+    "keywords": ["hope", "calm", "renewal"],
+    "upright": "After rough weather, quiet clarity feels almost surprising in its gentleness. In tarot tradition, The Star offers steady hope, emotional breathing room, and trust that small acts of care still matter. You do not have to fix everything tonight to feel grounded under a wide sky.",
+    "reversed": "Reversed, fatigue or disappointment can make it hard to believe your efforts are reaching anywhere. Cynicism sometimes wears the mask of practicality when your spirits are simply tired. Returning to one ordinary, restorative routine helps gentle faith return at its own pace.",
+    "question": "What simple thing brings you quiet relief and reminds you to keep going gently?",
+    "picture": "A kneeling woman pours water from two jugs onto land and into a pool under a bright eight-pointed star surrounded by seven smaller stars, with a bird in a distant tree."
+  },
+  {
+    "id": 18,
+    "name": "The Moon",
+    "suit": null,
+    "keywords": ["uncertainty", "dreams", "imagination"],
+    "upright": "At night, familiar shapes look strange, and half-heard worries can grow larger than they are in daylight. In tarot tradition, The Moon points to uncertain territory, vivid dreams, and feelings that do not fit neat labels yet. Walking carefully without rushing to fill in every shadow keeps you grounded.",
+    "reversed": "When reversed, confusing mist may slowly be lifting, revealing what was actually sitting on the path. An old worry might lose some of its sting once named in plain words. Giving yourself daylight and time helps sort real concerns from passing shadows.",
+    "question": "What uncertainty are you walking through right now, and what helps you keep your footing?",
+    "picture": "A pale full moon with a profile face shines between two stone towers as a crayfish climbs from a pool onto a winding path flanked by a howling dog and wolf."
+  },
+  {
+    "id": 19,
+    "name": "The Sun",
+    "suit": null,
+    "keywords": ["warmth", "clarity", "joy"],
+    "upright": "Plain warmth and uncomplicated joy are worth noticing when they arrive. In tarot tradition, The Sun stands for clear daylight, honest expression, and vitality shared openly with others. Let yourself enjoy what is working well right now without hunting for a hidden catch behind the brightness.",
+    "reversed": "Reversed, good light may feel slightly dimmed by fatigue, pride, or overthinking a straightforward moment. Perhaps you are downplaying a small success instead of letting it count. Stepping outside or sharing a plain laugh with someone brings warmth back within reach.",
+    "question": "What is bringing genuine warmth or clarity into your days that you can appreciate right now?",
+    "picture": "A smiling radiant sun shines over a brick wall topped with sunflowers as a naked child carrying a red banner rides cheerfully on a white horse."
+  },
+  {
+    "id": 20,
+    "name": "Judgement",
+    "suit": null,
+    "keywords": ["awakening", "review", "forgiveness"],
+    "upright": "Looking back over where you have been can suddenly clarify who you are becoming next. In tarot tradition, this card speaks of an honest reckoning, forgiving old missteps, and answering a deeper sense of purpose. You are allowed to grow beyond an earlier version of yourself.",
+    "reversed": "When reversed, harsh self-judgment can keep replaying past mistakes long after you have learned from them. You might also be ignoring a quiet call to step up into something new. Letting go of old guilt opens space for clearer action.",
+    "question": "What past version of yourself are you ready to forgive and grow beyond today?",
+    "picture": "A winged angel blows a golden trumpet draped with a cross banner in the clouds while naked figures rise with open arms from floating coffins on calm water."
+  },
+  {
+    "id": 21,
+    "name": "The World",
+    "suit": null,
+    "keywords": ["completion", "wholeness", "readiness"],
+    "upright": "Finishing a long stretch of work gives you a moment to stand back and take in the whole picture. In tarot tradition, The World celebrates completion, lessons woven together, and quiet readiness for what lies past this gate. Honor how far you have traveled before reaching for the next goal.",
+    "reversed": "Reversed, a project or chapter may feel almost done, with one loose thread still waiting for attention. Rushing past the finish line can rob you of the closure you worked for. Tying up that final detail lets you close the book cleanly.",
+    "question": "What cycle is reaching completion for you, and how would you like to honor the finish?",
+    "picture": "A draped figure holding two wands dances inside a large green laurel wreath tied with red ribbons, framed in the corners by an angel, eagle, bull, and lion."
+  },
+  {
+    "id": 22,
+    "name": "Ace of Wands",
+    "suit": "wands",
+    "keywords": ["spark", "drive", "inspiration"],
+    "upright": "A sudden burst of enthusiasm can make even an ordinary Tuesday feel wide open. In tarot tradition, the Aces carry raw potential, and this wand brings creative heat and the urge to start moving. Catch that initial spark with one concrete first step before everyday chores talk you out of it.",
+    "reversed": "Energy can feel stuck behind hesitation, as if a match keeps striking damp cardboard. You might feel restless without knowing where to aim your effort, or tired before a project begins. Checking whether an idea still excites you helps clear false starts.",
+    "question": "What fresh spark of curiosity deserves one small action from you today?",
+    "picture": "A glowing hand emerges from a pale cloud holding a leafy wooden club from which small green leaves fall over a green landscape with a distant castle."
+  },
+  {
+    "id": 23,
+    "name": "Two of Wands",
+    "suit": "wands",
+    "keywords": ["planning", "horizon", "choice"],
+    "upright": "Standing somewhere steady while looking out toward larger territory invites calm planning. In tarot tradition, this card captures the quiet moment after an idea takes root and before you pack your bag. Weighing your options carefully lets you choose a direction you genuinely want to commit to.",
+    "reversed": "Familiar routines can start to feel safer than they actually are, keeping your plans folded neatly in a drawer. You may also feel uneasy about leaving comfort behind for something unproven. Looking honestly at what staying put costs helps clarify your next move.",
+    "question": "What larger horizon are you looking toward while still standing on familiar ground?",
+    "picture": "A figure in red robes stands on a stone battlement holding a small globe in one hand and resting the other on an upright wand beside a second mounted wand."
+  },
+  {
+    "id": 24,
+    "name": "Three of Wands",
+    "suit": "wands",
+    "keywords": ["expansion", "waiting", "foresight"],
+    "upright": "Once you have sent your efforts out into the world, part of the work becomes watching the water. In tarot tradition, this card suggests early signs of progress and plans reaching beyond your own doorstep. Stay alert for small openings that build on what you already set in motion.",
+    "reversed": "Delays or slow replies can test your patience when your ships seem to take forever coming back. You might be tempted to abandon a good plan prematurely or overlook details closer to home. Reviewing your timelines calmly reveals what needs simple adjustment.",
+    "question": "Where have your earlier efforts already traveled farther than you give yourself credit for?",
+    "picture": "A cloaked figure stands on a cliff looking out over golden water with three small ships sailing in the distance and three tall wands planted in the ground."
+  },
+  {
+    "id": 25,
+    "name": "Four of Wands",
+    "suit": "wands",
+    "keywords": ["celebration", "home", "welcome"],
+    "upright": "Shared milestones deserve a real pause instead of rushing straight onto the next chore. In tarot tradition, this card honors hospitality, stable ground, and joy shared with people who helped carry the weight. Taking an hour to celebrate what is steady right now warms the road ahead.",
+    "reversed": "Small tensions at home or among friends can dull what should feel like a simple gathering. Sometimes a transition is still half-finished, making it awkward to relax completely. Clearing up one small misunderstanding makes room for easier company.",
+    "question": "What milestone or quiet comfort around you deserves a moment of honest gratitude?",
+    "picture": "Two figures raise flower bouquets beneath a bright garland hung across four upright wands in front of a stone castle and a joyful crowd."
+  },
+  {
+    "id": 26,
+    "name": "Five of Wands",
+    "suit": "wands",
+    "keywords": ["friction", "debate", "energy"],
+    "upright": "Lots of voices talking at once can feel noisy, yet lively friction also tests weak ideas quickly. In tarot tradition, this card often depicts playful sparring or competing priorities clashing out in the open. Asking what each side actually wants turns scattered noise into sharper focus.",
+    "reversed": "Avoided arguments rarely disappear; they tend to simmer quietly under polite conversation. On the other hand, you might simply be tired of fighting over small points that do not matter. Choosing which disagreements deserve your breath saves plenty of energy.",
+    "question": "Which noisy tug-of-war in your day could soften if everyone named their real goal?",
+    "picture": "Five young men in colorful tunics wave and cross wooden staves in different directions across an open hill without anyone appearing injured."
+  },
+  {
+    "id": 27,
+    "name": "Six of Wands",
+    "suit": "wands",
+    "keywords": ["recognition", "confidence", "progress"],
+    "upright": "Being noticed for steady work feels genuinely good, especially after quiet months nobody else saw. In tarot tradition, this card points to earned confidence, clear progress, and receiving honest support without shrinking away. Let yourself accept appreciation simply, while keeping your feet grounded for tomorrow.",
+    "reversed": "Self-doubt can make praise slide right off, or leave you hungry for applause that feels hollow once it arrives. You may be comparing your timeline unfairly against someone else's highlight reel. Defining success on your own plain terms steadies your pride.",
+    "question": "Where have you earned quiet confidence that you do not need anyone else to validate?",
+    "picture": "A rider wearing a laurel wreath rides a white horse through a cheering crowd carrying a wand topped with a second wreath as attendants walk beside him."
+  },
+  {
+    "id": 28,
+    "name": "Seven of Wands",
+    "suit": "wands",
+    "keywords": ["resolve", "defense", "conviction"],
+    "upright": "Standing up for something you care about can feel tiring when questions keep coming from below. In tarot tradition, this card highlights steady resolve and holding the high ground you worked to reach. You do not need to win over every critic to stay true to your stance.",
+    "reversed": "Exhaustion from constantly defending your choices can make you either cave too easily or snap at harmless questions. Check whether every challenge is truly a threat, or if you can put down your guard somewhere safe. Picking your battles preserves your strength.",
+    "question": "Which conviction is genuinely worth holding onto, and where can you safely lower your guard?",
+    "picture": "A figure in mismatched shoes stands on rocky high ground bracing a long staff to block six other staves rising from below."
+  },
+  {
+    "id": 29,
+    "name": "Eight of Wands",
+    "suit": "wands",
+    "keywords": ["speed", "movement", "news"],
+    "upright": "After long pauses, days can suddenly fill with quick replies, clear openings, and brisk momentum. In tarot tradition, this card signals swift motion and messages traveling without heavy baggage. Moving decisively while the path is clear helps you catch the current instead of chasing it later.",
+    "reversed": "Hurrying when signals are crossed usually leads to missed details and unnecessary frustration. A schedule may be stalling out, or your own impatience may be pushing before things are ready. Slowing your pace by half a step keeps mistakes small.",
+    "question": "Where is momentum picking up cleanly, and what can wait until the dust settles?",
+    "picture": "Eight leafy wooden wands fly diagonally downward in neat formation through a clear pale sky above a quiet river valley."
+  },
+  {
+    "id": 30,
+    "name": "Nine of Wands",
+    "suit": "wands",
+    "keywords": ["grit", "caution", "resilience"],
+    "upright": "Being bruised from earlier rounds naturally makes you watchful as the last stretch approaches. In tarot tradition, this card respects hard-won endurance and knowing how close you are to finishing. Rest your shoulders when you can, because caution works best when it does not turn into rigid armor.",
+    "reversed": "Wearing old vigilance into calm rooms can exhaust you faster than any real obstacle. Stubbornly refusing help when you are already worn down keeps the load heavier than needed. Letting someone share the watch gives you space to breathe.",
+    "question": "Where are you still bracing for an old difficulty that has already passed?",
+    "picture": "A bandaged figure leans carefully on one tall staff looking sideways while eight more upright wands form a sturdy fence behind him."
+  },
+  {
+    "id": 31,
+    "name": "Ten of Wands",
+    "suit": "wands",
+    "keywords": ["burden", "effort", "responsibility"],
+    "upright": "Carrying everything by yourself proves how capable you are, right up until it blocks your view of the road. In tarot tradition, this card shows heavy duty nearing its destination. Setting down even two sticks that belong to someone else lets you reach the door upright.",
+    "reversed": "Dropping everything in frustration or secretly resenting promises you made are common signs of overload. You do not owe endless rescue work at the cost of your own steadiness. Asking what can be delegated, delayed, or declined brings quick relief.",
+    "question": "Which heavy task in your arms right now was never meant to be carried alone?",
+    "picture": "A bent figure walks toward a distant town hugging ten long wands tightly against his chest so they obscure his sight ahead."
+  },
+  {
+    "id": 32,
+    "name": "Page of Wands",
+    "suit": "wands",
+    "keywords": ["curiosity", "news", "playfulness"],
+    "upright": "Fresh curiosity turns unfamiliar work into an interesting experiment rather than a strict exam. In tarot tradition, this Page brings playful energy, lively messages, and genuine willingness to learn out loud. Give yourself permission to try something badly at first just to see what catches fire.",
+    "reversed": "Scattered enthusiasm can leave you starting five hobbies by noon and finishing none by dusk. A bit of self-consciousness might also keep you from sharing an early idea. Picking one small playful test gets you moving without pressure.",
+    "question": "What new subject or creative itch feels inviting enough to explore just for the fun of it?",
+    "picture": "A young person in a salamander-patterned tunic stands in a desert holding a sprouting staff upright and gazing intently at its tip."
+  },
+  {
+    "id": 33,
+    "name": "Knight of Wands",
+    "suit": "wands",
+    "keywords": ["boldness", "action", "urgency"],
+    "upright": "Wholehearted energy can carry you past doubts that look huge when sitting completely still. In tarot tradition, this Knight charges toward adventure with warm confidence and visible impatience for small talk. Pairing that lively courage with one glance at your map keeps bold moves constructive.",
+    "reversed": "Rushing headlong without checking the ground can leave broken promises or burned energy in your wake. Frustration rises quickly when slow people or slow systems block your stride. Pausing for ten quiet breaths prevents needless sharp turns.",
+    "question": "Where would bold action serve you today, and where does haste need a steady rein?",
+    "picture": "An armored rider wearing red plumes charges forward across desert dunes on a rearing horse while raising a leafy wand high."
+  },
+  {
+    "id": 34,
+    "name": "Queen of Wands",
+    "suit": "wands",
+    "keywords": ["warmth", "presence", "assurance"],
+    "upright": "Quiet self-trust draws people closer without asking you to perform loudly for attention. In tarot tradition, this Queen radiates cheerful warmth, practical courage, and honest pride in her own voice. Standing comfortably in who you are lets others relax and bring their best forward too.",
+    "reversed": "Comparison or dimmed confidence can tempt you either to shrink back or overcompensate loudly. Tiredness sometimes turns warm leadership into sharp impatience with everyone around you. Reconnecting with something you genuinely enjoy restores natural ease.",
+    "question": "What helps you feel most at ease and openly yourself in a crowded room?",
+    "picture": "A crowned queen in golden robes sits on a lion-carved throne holding a sunflower in one hand and a wand in the other with a black cat at her feet."
+  },
+  {
+    "id": 35,
+    "name": "King of Wands",
+    "suit": "wands",
+    "keywords": ["vision", "leadership", "candor"],
+    "upright": "Big ideas last longest when backed by steady character and plain-spoken daily follow-through. In tarot tradition, this King sees the wide arc of a project and inspires others by example rather than loud noise. Sharing your vision clearly gives people something solid to build beside you.",
+    "reversed": "Unchecked pride or impatience can turn clear leadership into steamrolling quieter voices in the room. Sometimes high expectations for yourself leave little room for ordinary human limits. Listening closely to one steady advisor balances broad ambition.",
+    "question": "How can you lead with clear vision today while leaving real space for other people's pace?",
+    "picture": "A bearded king in red and orange robes wearing a flame-shaped crown sits on a throne decorated with lions and salamanders while holding a blooming wand."
+  },
+  {
+    "id": 36,
+    "name": "Ace of Cups",
+    "suit": "cups",
+    "keywords": ["tenderness", "openness", "grace"],
+    "upright": "Something soft and generous may be asking for space in your chest today. In tarot tradition, the Ace of Cups marks emotional renewal, quiet affection, and an unguarded heart ready to receive or offer kindness. Letting yourself feel moved by small ordinary beauty keeps daily life alive.",
+    "reversed": "Guarding your feelings can look like politeness while quietly keeping real closeness at arm's length. You might feel drained from giving care without refilling your own cup first. Gentle honesty about what touches or tires you opens the valve again.",
+    "question": "Where could you let warmth or simple tenderness in without talking yourself out of it?",
+    "picture": "A bright hand from a cloud holds an overflowing chalice above a lotus pond while a white dove descends toward the rim carrying a small wafer."
+  },
+  {
+    "id": 37,
+    "name": "Two of Cups",
+    "suit": "cups",
+    "keywords": ["trust", "reciprocity", "meeting"],
+    "upright": "True meeting happens when two people listen without keeping score. In tarot tradition, this card speaks of mutual respect, shared affection, and an easy handshake between equals. Whether in friendship, romance, or honest teamwork, paying attention to fairness makes the bond feel safe and steady.",
+    "reversed": "Small misunderstandings or unspoken expectations can tilt an otherwise caring connection slightly off center. Sometimes you may be saying yes out of habit when a part of you feels unheard. Speaking plainly about what both sides need restores even footing.",
+    "question": "Which relationship in your life benefits most when both sides feel genuinely heard?",
+    "picture": "A man and woman face each other offering golden cups beneath a winged caduceus and a red lion head floating between them."
+  },
+  {
+    "id": 38,
+    "name": "Three of Cups",
+    "suit": "cups",
+    "keywords": ["friendship", "laughter", "community"],
+    "upright": "Good company lightens heavy weeks in a way solitary effort rarely can. In tarot tradition, this card celebrates loyal friends, shared meals, and raising a glass to ordinary survival as well as big wins. Making time for people who know your unpolished self keeps perspective warm.",
+    "reversed": "Crowded social calendars can occasionally leave you feeling oddly lonely or stretched too thin. Gossip, comparison, or silent third-wheel tension can also spoil easy gathering. Choosing one trusted conversation over a noisy room brings genuine connection back.",
+    "question": "Who in your circle brings easy laughter, and when did you last spend unhurried time together?",
+    "picture": "Three women in colorful robes raise golden cups together in a circle surrounded by ripe pumpkins, grapes, and harvest fruit."
+  },
+  {
+    "id": 39,
+    "name": "Four of Cups",
+    "suit": "cups",
+    "keywords": ["restlessness", "withdrawal", "reflection"],
+    "upright": "Boredom or quiet dissatisfaction can settle in even when nothing is visibly broken. In tarot tradition, this card shows a moment of inward withdrawal where familiar offerings no longer stir interest. Sitting with that flat mood for a bit without forcing cheer often shows what you truly miss.",
+    "reversed": "Lifting your eyes from old disappointment lets small invitations become visible again. You may be waking up from a dull stretch and noticing one option worth trying. A slight shift in routine can break the gray spell.",
+    "question": "What quiet offer or small comfort right beside you have you been too distracted to notice?",
+    "picture": "A young figure sits cross-legged beneath a tree with folded arms looking at three cups on the grass while a hand from a cloud offers a fourth cup."
+  },
+  {
+    "id": 40,
+    "name": "Five of Cups",
+    "suit": "cups",
+    "keywords": ["grief", "regret", "remains"],
+    "upright": "Loss hurts, and pretending otherwise rarely helps anyone heal faster. In tarot tradition, this card honors real sorrow over what spilled while gently reminding you that not everything was lost. Once you have grieved what changed, turning slightly reveals what is still standing intact behind you.",
+    "reversed": "Slowly easing your grip on regret lets you look forward without erasing what mattered. You may be ready to forgive yourself for an honest mistake or accept comfort from someone nearby. Small signs of resilience deserve notice alongside the ache.",
+    "question": "Even while mourning what changed, what quiet support is still standing steady behind you?",
+    "picture": "A figure in a black cloak bows his head over three spilled goblets while two upright cups remain behind him near a bridge crossing a river toward a house."
+  },
+  {
+    "id": 41,
+    "name": "Six of Cups",
+    "suit": "cups",
+    "keywords": ["memory", "kindness", "roots"],
+    "upright": "Old memories can return on an ordinary afternoon like an unexpected scent from childhood. In tarot tradition, this card touches on nostalgia, simple generosity, and revisiting places or habits that once felt safe. Carrying the kindness of your roots forward works better than trying to live inside yesterday.",
+    "reversed": "Living too deeply in past versions of yourself can make present choices feel strangely small. Alternatively, an old dynamic might be ready to update into adult terms. Keeping fond memories while meeting today as it is keeps growth moving.",
+    "question": "Which simple kindness from your earlier years still feels worth carrying into today?",
+    "picture": "In a sunlit stone courtyard, an older child hands a cup filled with white flowers to a younger child beside four more flower-filled cups."
+  },
+  {
+    "id": 42,
+    "name": "Seven of Cups",
+    "suit": "cups",
+    "keywords": ["daydream", "options", "discernment"],
+    "upright": "Plenty of enticing possibilities can dazzle you until every path looks equally urgent. In tarot tradition, this card warns lightly against mistaking a bright daydream for a lived commitment. Picking one grounded option to test in real daylight turns floating wishes into something you can hold.",
+    "reversed": "Cloudy indecision begins clearing when you separate real values from shiny distractions. You may suddenly realize half the choices on your list were never yours to begin with. Choosing one plain step brings immediate relief.",
+    "question": "Among all the ideas floating in front of you, which single one feels real enough to test this week?",
+    "picture": "A shadowed figure stands in silhouette facing seven floating cups emerging from clouds, holding a castle, jewels, a wreath, a dragon, a face, a snake, and a veiled form."
+  },
+  {
+    "id": 43,
+    "name": "Eight of Cups",
+    "suit": "cups",
+    "keywords": ["departure", "search", "honesty"],
+    "upright": "Walking away from something that looks fine on paper takes quiet honesty. In tarot tradition, this card marks leaving an outgrown situation to look for deeper meaning, even before the next shore is clear. You can feel grateful for what something gave you and still know it is time to go.",
+    "reversed": "Lingering out of habit or fear of starting over can leave you half in and half out of the door. Sometimes returning to check whether something truly ended brings useful clarity. Either staying whole-heartedly or leaving cleanly beats drifting.",
+    "question": "What has quietly outlived its meaning for you even if nothing looks wrong on the surface?",
+    "picture": "Under a crescent moon with an eclipsed face, a cloaked traveler walks uphill toward dark mountains using a staff, leaving eight neatly stacked cups behind."
+  },
+  {
+    "id": 44,
+    "name": "Nine of Cups",
+    "suit": "cups",
+    "keywords": ["contentment", "gratitude", "ease"],
+    "upright": "Enjoying a good stretch without apologizing for it is an everyday skill worth practicing. In tarot tradition, this card reflects deep personal satisfaction, simple physical pleasure, and savoring what finally went right. Notice how full the table already is before automatically writing a longer wish list.",
+    "reversed": "Chasing comfort as a quick fix can leave a flat aftertaste once the novelty wears off. You might also feel shy about enjoying good news while others struggle. Real contentment comes from appreciating enough rather than grabbing more.",
+    "question": "What part of your life already feels genuinely enough when you pause to notice it?",
+    "picture": "A beaming figure with folded arms sits comfortably on a wooden bench in front of a blue drape displaying nine golden cups arranged in a neat arch."
+  },
+  {
+    "id": 45,
+    "name": "Ten of Cups",
+    "suit": "cups",
+    "keywords": ["harmony", "belonging", "peace"],
+    "upright": "Warmth around a shared table makes ordinary evenings feel quietly rich. In tarot tradition, this card points to emotional belonging, family peace, and lasting care built over imperfect days. Happiness rarely looks like a polished poster; it shows up in steady affection and room to breathe.",
+    "reversed": "Comparing your real household or relationships against an idealized picture creates needless sting. Unspoken tension under a cheerful surface asks for gentle conversation rather than pretending. Real belonging makes space for honest rough patches too.",
+    "question": "Where does everyday belonging show up in your life right now, imperfections included?",
+    "picture": "A couple stands with arms raised beside two dancing children near a small cottage beneath a bright rainbow holding ten golden cups."
+  },
+  {
+    "id": 46,
+    "name": "Page of Cups",
+    "suit": "cups",
+    "keywords": ["wonder", "sensitivity", "gesture"],
+    "upright": "Surprising ideas and tender feelings often arrive wearing clumsy, playful, unpolished clothes. In tarot tradition, this Page brings gentle curiosity, sincere apologies, and creative impulses that refuse to stay overly serious. Treating a small creative nudge kindly lets it grow calmly without fear of ridicule.",
+    "reversed": "Hurt feelings or creative shyness can make you pull your shell shut at the slightest critique. You might also be waiting for a dramatic sign instead of trusting a soft inclination. Offering yourself a little humor keeps sensitivity resilient.",
+    "question": "What unexpected creative hunch or tender feeling deserves a kind welcome today?",
+    "picture": "A youth in a blue floral tunic stands beside calm rippled sea water gazing in surprise at a small fish poking its head out of a golden cup."
+  },
+  {
+    "id": 47,
+    "name": "Knight of Cups",
+    "suit": "cups",
+    "keywords": ["sincerity", "courtesy", "idealism"],
+    "upright": "Moving toward something with genuine affection gives ordinary gestures a quiet grace. In tarot tradition, this Knight follows heart and imagination, offering creative proposals, honest peace offerings, and romantic sincerity. Grounding your ideals in one practical commitment keeps lovely words connected to real daily life.",
+    "reversed": "Moodiness or chasing idealized fantasies can make reality look disappointingly plain by comparison. Smooth promises mean very little unless daily actions match them. Checking whether a feeling holds steady on an ordinary weekday keeps things honest.",
+    "question": "Where can you back a sincere feeling or creative wish with one grounded action?",
+    "picture": "An armored knight with wings on his helmet rides a slow white horse across a green plain beside a winding stream while holding a golden cup forward."
+  },
+  {
+    "id": 48,
+    "name": "Queen of Cups",
+    "suit": "cups",
+    "keywords": ["empathy", "listening", "calm"],
+    "upright": "Listening deeply without rushing to fix someone else's pain is much rarer than advice. In tarot tradition, this Queen models emotional steadiness, quiet empathy, and trust in subtle perception. Holding space for others works best when you also keep gentle edges around your own energy.",
+    "reversed": "Absorbing everyone else's worry leaves you soggy and irritable by evening. You might be neglecting your own feelings while playing quiet caretaker for the whole room. Stepping back into quiet water of your own restores clear boundaries.",
+    "question": "How can you stay compassionate toward someone else while keeping your own feet on dry ground?",
+    "picture": "A crowned queen sits on a stone throne at the water's edge gazing thoughtfully at a covered ornate golden cup held in both hands."
+  },
+  {
+    "id": 49,
+    "name": "King of Cups",
+    "suit": "cups",
+    "keywords": ["composure", "counsel", "steadiness"],
+    "upright": "Feeling deeply does not mean letting every passing wave steer the whole boat. In tarot tradition, this King shows emotional maturity, steady counsel under pressure, and quiet compassion tempered by lived wisdom. Staying calm in rough water helps people around you find their breath too.",
+    "reversed": "Pushing feelings down behind a blank face can eventually leak out sideways as coldness or quiet resentment. Emotional control differs from emotional numbness. Naming what stirs beneath the surface keeps steadiness genuine rather than stiff.",
+    "question": "What helps you stay calm and humane when feelings around you run choppy?",
+    "picture": "A crowned king wearing blue and gold robes sits on a stone throne floating atop restless waves, holding a cup in one hand and a short scepter in the other."
+  },
+  {
+    "id": 50,
+    "name": "Ace of Swords",
+    "suit": "swords",
+    "keywords": ["clarity", "truth", "insight"],
+    "upright": "A sudden clear sentence can slice right through weeks of mental fog. In tarot tradition, the Ace of Swords stands for sharp perception, plain honesty, and seeing a problem without sugarcoating it. Using that clarity gently rather than as a weapon helps everyone breathe easier.",
+    "reversed": "Muddled thinking or words spoken in haste can leave a situation messier than before. You might be circling around an obvious fact because stating it feels awkward. Writing down the plain question on paper clears away extra noise.",
+    "question": "What plain truth becomes obvious as soon as you strip away polite excuses?",
+    "picture": "A bright hand emerging from a cloud grips an upright double-edged sword whose tip passes through a golden crown adorned with an olive branch and a palm."
+  },
+  {
+    "id": 51,
+    "name": "Two of Swords",
+    "suit": "swords",
+    "keywords": ["stalemate", "hesitation", "balance"],
+    "upright": "Holding two fair objections in perfect balance can freeze your hands when neither choice feels comfortable. In tarot tradition, this card captures a deliberate truce or brief pause before making a hard call. Taking off the blindfold means accepting that no choice comes without trade-offs.",
+    "reversed": "Avoiding a decision grows heavier once facts start leaking through anyway. You may already know which way the scales lean and feel tired of keeping both arms up. One honest conversation ends an exhausting stalemate.",
+    "question": "What choice are you keeping on pause because both options ask something real of you?",
+    "picture": "A blindfolded woman in a pale robe sits on a stone bench before restless sea waves beneath a crescent moon, holding two large swords crossed across her chest."
+  },
+  {
+    "id": 52,
+    "name": "Three of Swords",
+    "suit": "swords",
+    "keywords": ["heartache", "honesty", "release"],
+    "upright": "Sharp disappointment leaves no room for pretending that everything around you is fine. In tarot tradition, this card acknowledges honest sorrow, painful words, or a plain truth that stings even when it needed hearing. Letting tears or frustration move through cleanly keeps hurt from turning cold inside.",
+    "reversed": "Slowly, sharp edges begin softening as shock settles into perspective. You may be ready to forgive someone, release an old wound, or stop replaying a painful conversation. Gentle care helps scar tissue stay flexible rather than stiff.",
+    "question": "What hurt or disappointment needs honest acknowledgment so it no longer sits quietly in your chest?",
+    "picture": "Three metal swords pierce cleanly through a large red heart floating against heavy gray rain clouds."
+  },
+  {
+    "id": 53,
+    "name": "Four of Swords",
+    "suit": "swords",
+    "keywords": ["rest", "recovery", "quiet"],
+    "upright": "Stepping away from argument and constant problem-solving is basic maintenance, not quiet surrender. In tarot tradition, this card prescribes real mental quiet, deep sleep, and setting down your armor for a while. Your mind sorts difficult puzzles much better after an unhurried night of genuine stillness.",
+    "reversed": "Restlessness can keep your brain spinning even when your eyes are shut. Pushing straight through burnout without taking an afternoon off rarely saves time in the end. Scheduling quiet space before exhaustion forces the issue helps recovery stick.",
+    "question": "Where does your mind urgently need a quiet pause away from screens, noise, and problem-solving?",
+    "picture": "A stone effigy of a knight lies peacefully with folded hands atop a tomb beneath a stained glass window as three swords hang above and one rests below."
+  },
+  {
+    "id": 54,
+    "name": "Five of Swords",
+    "suit": "swords",
+    "keywords": ["conflict", "ego", "aftermath"],
+    "upright": "Winning an argument at the cost of goodwill often leaves a cold taste in the mouth. In tarot tradition, this card asks you to look honestly at hollow victories, bruised pride, and petty scorekeeping. Knowing when to walk away beats proving you were right to an empty room.",
+    "reversed": "Wanting to lay down old grudges and repair bruised trust is a mature turning point. You might realize a past squabble was never worth the distance it built. Taking one small step toward peace or clean closure frees up mental space.",
+    "question": "Is there a disagreement where being right matters less than keeping dignity and peace intact?",
+    "picture": "A smirking figure gathers three swords while two more lie on the ground as two defeated figures walk away beside choppy gray water."
+  },
+  {
+    "id": 55,
+    "name": "Six of Swords",
+    "suit": "swords",
+    "keywords": ["transition", "relief", "passage"],
+    "upright": "Moving from rough water toward a calmer shore often happens quietly, without fanfare or immediate joy. In tarot tradition, this card marks gradual healing, changing scenery, and carrying only essential lessons forward. Even if you still feel tired, the hardest stretch is slowly slipping behind you.",
+    "reversed": "Unfinished business can make it feel as though your boat keeps bumping back against the dock. Resisting a needed shift keeps you circling familiar frustrations. Asking what keeps snagging the rope lets you untie and move on.",
+    "question": "What calmer shore are you slowly moving toward, even if you still feel tired from the crossing?",
+    "picture": "A hooded woman and child sit quietly in a wooden boat while a ferryman poles them across choppy water toward smoother shores with six upright swords planted in the bow."
+  },
+  {
+    "id": 56,
+    "name": "Seven of Swords",
+    "suit": "swords",
+    "keywords": ["strategy", "caution", "discretion"],
+    "upright": "Taking an indirect route can reflect quiet cleverness, or an urge to slip past a difficult conversation. In tarot tradition, this card raises questions about privacy, shortcuts, and hidden motives. Check whether your careful plan protects something precious or simply avoids standing openly behind your choice.",
+    "reversed": "Secrets and half-truths eventually feel heavier to carry than plain words. You may be ready to come clean, rethink a clever shortcut, or notice someone acting evasively. Straightforward honesty clears awkward air faster than maneuvering.",
+    "question": "Where are you taking a roundabout route when plain directness might actually feel lighter?",
+    "picture": "A man in boots tiptoes away from a colorful camp holding five swords by their blades while glancing back over his shoulder at two swords left upright."
+  },
+  {
+    "id": 57,
+    "name": "Eight of Swords",
+    "suit": "swords",
+    "keywords": ["doubt", "confinement", "perspective"],
+    "upright": "Anxious thoughts can weave a fence that feels solid until you test one post with your hand. In tarot tradition, this card depicts feeling trapped more by fear and narrow focus than by locked doors. Looking down at your own feet often reveals more room to move than you thought.",
+    "reversed": "Loosening old mental knots brings a sudden rush of breathing room and self-trust. You may be challenging a negative story you repeated for years as if it were law. Testing one small free step proves the bind is looser than it felt.",
+    "question": "What rule or worry is making you feel boxed in when the path ahead might actually be open?",
+    "picture": "A blindfolded woman loosely bound with rope stands on muddy ground near shallow water surrounded by eight upright swords planted in an uneven ring."
+  },
+  {
+    "id": 58,
+    "name": "Nine of Swords",
+    "suit": "swords",
+    "keywords": ["worry", "insomnia", "strain"],
+    "upright": "Three in the morning magnifies ordinary problems into towering disasters that shrink by breakfast. In tarot tradition, this card speaks directly to sleepless worry, harsh self-blame, and looping thoughts. Sharing what scares you with a steady friend or writing it down takes away half its grip.",
+    "reversed": "Morning light helps separate real tasks from sleepless nightmares that felt undeniable overnight. You may still feel worn out, yet perspective is returning step by step. Asking for ordinary practical help eases pressure faster than silent fretting.",
+    "question": "Which nighttime worry shrinks to manageable size when you look at it in plain daylight?",
+    "picture": "A figure sits upright in bed covering their face in both hands beneath a dark wall displaying nine horizontal swords above a quilted blanket."
+  },
+  {
+    "id": 59,
+    "name": "Ten of Swords",
+    "suit": "swords",
+    "keywords": ["finality", "exhaustion", "dawn"],
+    "upright": "Hitting the bottom of an exhausting stretch has one quiet mercy: it cannot get worse from there. In tarot tradition, this card marks a decisive end to prolonged strain, even as light breaks along the horizon. Let a finished chapter stay finished so your shoulders can finally drop.",
+    "reversed": "Slow recovery after burnout takes patience rather than forcing instant bounce-back energy. You may be realizing you survived something difficult and do not have to carry its weight into tomorrow. Rest and small routines mend steady ground.",
+    "question": "What worn-out struggle can you finally stop fighting so the morning can begin cleanly?",
+    "picture": "A cloaked figure lies face down on dark ground with ten swords along his back as golden dawn light breaks beneath black clouds over calm water."
+  },
+  {
+    "id": 60,
+    "name": "Page of Swords",
+    "suit": "swords",
+    "keywords": ["alertness", "questions", "candor"],
+    "upright": "Sharp curiosity keeps your eyes wide open and helps you spot loose threads before they unravel. In tarot tradition, this Page stands for lively inquiry, frank questions, and gathering real facts rather than rumors. Keeping warmth alongside your sharp wit ensures plain talk lands well.",
+    "reversed": "Talking fast without listening, or jumping quickly to cynical conclusions, makes small conversations prickly. Sometimes scattered gossip replaces useful curiosity. Pausing to verify one detail first and soften your tone turns sharp edge into clear, fair thinking.",
+    "question": "What honest question have you been wanting to ask so you can see the facts clearly?",
+    "picture": "A young figure stands on windswept green hills holding an upright sword in both hands while looking back over one shoulder beneath scattered clouds and birds."
+  },
+  {
+    "id": 61,
+    "name": "Knight of Swords",
+    "suit": "swords",
+    "keywords": ["directness", "speed", "conviction"],
+    "upright": "Decisive thinking cuts cleanly through dithering when a clear task simply needs doing right now. In tarot tradition, this Knight races toward truth and debate with fearless focus and zero small talk. Remembering that people have feelings alongside logic helps your speed build rather than bruise.",
+    "reversed": "Charging into arguments headfirst can knock over allies before they finish their sentence. Mental impatience also leads to skipping steps you later have to redo. Taking a breath before hitting send protects both clarity and kindness.",
+    "question": "Where is swift, direct action needed today, and how can you keep kindness in the room?",
+    "picture": "An armored knight leans forward on a galloping white horse raising a drawn sword against fierce winds bending trees and swirling clouds."
+  },
+  {
+    "id": 62,
+    "name": "Queen of Swords",
+    "suit": "swords",
+    "keywords": ["discernment", "independence", "fairness"],
+    "upright": "Clear personal boundaries and dry humor come naturally after you have weathered a few hard illusions. In tarot tradition, this Queen values plain speech, sharp discernment, and fair judgment completely unclouded by flattery. Knowing your own mind lets you stay courteous without softening necessary lines.",
+    "reversed": "Protective coolness can stiffen into cynicism or sharp criticism when old hurts stay guarded. You might be holding people at arm's length before giving them a fair chance. Letting warmth soften your edges keeps honesty approachable.",
+    "question": "Where can clear, unvarnished honesty help both you and someone else stand on firmer ground?",
+    "picture": "A crowned queen in blue robes sits sideways on a carved stone throne holding an upright sword in her right hand and gesturing forward with her left."
+  },
+  {
+    "id": 63,
+    "name": "King of Swords",
+    "suit": "swords",
+    "keywords": ["reason", "ethics", "judgment"],
+    "upright": "Sound judgment balances clear, logical reasoning with steady fairness, especially when everyone else in the room feels rattled. In tarot tradition, this King represents ethical thinking, impartial advice, and choosing principle over easy convenience. Explaining your reasons plainly earns trust even when a call is difficult.",
+    "reversed": "Cold detachment or rigid rules can leave human realities out of the equation. Intellect used to score points instead of solving problems quickly turns sour. Checking whether a strict standard still serves fairness keeps authority grounded.",
+    "question": "What decision in front of you calls for calm, impartial thinking rather than passing emotion?",
+    "picture": "A stern king in blue and purple robes sits facing forward on a stone throne decorated with butterflies, holding a raised upright sword in his right hand."
+  },
+  {
+    "id": 64,
+    "name": "Ace of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["seed", "grounding", "opportunity"],
+    "upright": "Something tangible and practical is ready to take root if you give it steady soil. In tarot tradition, the Ace of Pentacles points to grounded beginnings, steady craft, and material habits built slowly over time. Treating a small practical opening with care lets it grow naturally.",
+    "reversed": "Scattered follow-through or neglecting ordinary physical needs can stall a promising start before it settles. You might be waiting for a giant windfall while ignoring small steady steps nearby. Tending one concrete detail brings your feet back to earth.",
+    "question": "What small, practical seed in front of you is worth tending patiently over the next month?",
+    "picture": "A glowing hand emerges from a cloud holding a large golden coin above a hedged flower garden with a stone archway leading toward distant blue mountains."
+  },
+  {
+    "id": 65,
+    "name": "Two of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["juggling", "adaptability", "rhythm"],
+    "upright": "Keeping two or three priorities moving smoothly takes natural rhythm far more than brute strain. In tarot tradition, this card reflects flexible balance, handling shifting schedules with good humor, and adjusting your weight as waves rise. Notice where lightness helps you stay upright without dropping what counts.",
+    "reversed": "Trying to juggle too many commitments eventually makes your wrists ache and deadlines blur together. Something ordinary may need to pause briefly so the essentials stop wobbling. Choosing two clear priorities for this week restores steadier footing.",
+    "question": "Which competing demands in your schedule need a simpler rhythm instead of faster juggling?",
+    "picture": "A figure in a tall red hat dances on uneven ground beside rolling waves with ships while balancing two golden pentacles inside a green infinity ribbon."
+  },
+  {
+    "id": 66,
+    "name": "Three of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["craft", "teamwork", "learning"],
+    "upright": "Good work grows noticeably stronger when people bring different practical skills to the same scaffold. In tarot tradition, this card honors careful craft, constructive feedback, and steady collaboration where every role matters. Listening closely to experienced hands around you turns rough plans into lasting structure.",
+    "reversed": "Misaligned expectations or working in isolated silos slows down shared projects. You might feel undervalued in a group, or frustrated with sloppy shortcuts around you. Clarifying who owns which piece gets everyone building cleanly again.",
+    "question": "Where would inviting another perspective or skilled hand make your work steadier and easier?",
+    "picture": "A stonemason stands on a wooden bench holding tools inside a stone archway while two robed figures examine an architectural plan beside three carved pentacles."
+  },
+  {
+    "id": 67,
+    "name": "Four of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["security", "holding", "caution"],
+    "upright": "Protecting what you have built is sensible after lean seasons, as long as caution does not turn into cramp. In tarot tradition, this card highlights saving, security, and holding onto stability. Checking whether you are guarding resources wisely or clinging out of habit brings healthy perspective.",
+    "reversed": "Loosening a tight grip on time, belongings, or old worries lets fresh air enter the room again. Alternatively, impulsive spending might be covering up an anxious week. Practicing measured generosity and simple everyday stewardship restores steady calm.",
+    "question": "What are you holding onto tightly right now out of habit rather than real need?",
+    "picture": "A crowned figure sits on a stone block outside a city hugging one pentacle to his chest, balancing one on his head, and pinning two under his boots."
+  },
+  {
+    "id": 68,
+    "name": "Five of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["hardship", "shelter", "solidarity"],
+    "upright": "Cold stretches feel sharper when you walk past warm windows alone. In tarot tradition, this card acknowledges lean times, worry, and physical weariness while quietly reminding you that shelter and support often stand closer than pride allows you to look. Asking for company does not erase your dignity.",
+    "reversed": "Gradually finding warmer footing after a rough patch starts with accepting help when offered. Slowly, practical relief or community steadiness begins replacing isolation. Letting yourself walk inside out of the cold marks a quiet turn.",
+    "question": "Where could letting someone walk beside you ease a weight you have been carrying in the cold?",
+    "picture": "Two ragged figures trudge barefoot through falling snow past a lit stained-glass church window bearing five golden pentacles."
+  },
+  {
+    "id": 69,
+    "name": "Six of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["generosity", "fairness", "exchange"],
+    "upright": "Healthy giving and receiving both depend on clear respect between people. In tarot tradition, this card points to practical generosity, sharing spare capacity, and accepting help graciously when it is your turn to need it. Keep an eye on fairness so kindness stays clean on every side.",
+    "reversed": "Strings attached to a favor or feeling quietly drained from over-giving leaves everyone uncomfortable. Sometimes you give endlessly simply to avoid needing anyone else in return. Balanced exchange respects both your own limits and another person's dignity.",
+    "question": "Where in your life is giving or receiving asking for clearer fairness right now?",
+    "picture": "A merchant in red robes holds balanced scales in one hand while dropping coins into the outstretched hands of two kneeling figures."
+  },
+  {
+    "id": 70,
+    "name": "Seven of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["patience", "assessment", "ripening"],
+    "upright": "Slow projects rarely show their full yield on the exact day you finish digging. In tarot tradition, this card captures pausing mid-season to examine how your work is growing and whether it needs pruning or time. Quiet evaluation beats tearing up roots out of impatience.",
+    "reversed": "Second-guessing steady effort every afternoon leaves you worn out before harvest. On the other hand, pouring energy into something clearly stalled may deserve an honest rethink. Checking real progress calmly tells you whether to wait or adjust.",
+    "question": "Which long-term effort in your life simply needs steady patience rather than frantic tinkering?",
+    "picture": "A gardener in blue and orange clothes leans thoughtfully on a wooden hoe gazing at a green bush bearing seven golden pentacles."
+  },
+  {
+    "id": 71,
+    "name": "Eight of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["practice", "diligence", "focus"],
+    "upright": "Repeating a small practical skill carefully on an ordinary morning builds real, lasting mastery faster than grand speeches. In tarot tradition, this card honors quiet apprenticeship, honest pride in careful details, and patient repetition. Focusing cleanly on one task on your workbench brings surprising calm.",
+    "reversed": "Going through the motions carelessly or chasing rigid perfection on minor details slows down real learning. Boredom with routine can tempt you into cutting corners you normally respect. Returning to steady, purposeful practice brings quiet satisfaction back.",
+    "question": "What craft or everyday skill would feel rewarding to practice carefully one step at a time?",
+    "picture": "A craftsperson sits on a wooden bench near a distant town using a hammer and chisel to carve a pentacle beside a neat vertical row of finished ones."
+  },
+  {
+    "id": 72,
+    "name": "Nine of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["sufficiency", "ease", "independence"],
+    "upright": "Quietly enjoying a peaceful space built through your own steady care feels grounded and honestly earned. In tarot tradition, this card reflects self-reliance, unhurried appreciation for everyday comforts, and savoring peaceful independence. Slow down long enough to enjoy the garden you spent whole seasons tending.",
+    "reversed": "Working nonstop without pausing to enjoy what you built turns independence into lonely routine. You might also be stretching comfort beyond what feels sustainable just for appearances. Real sufficiency rests lightly and needs very little show.",
+    "question": "What steady comfort you built yourself deserves your unhurried enjoyment today?",
+    "picture": "A woman in a rich patterned robe stands among ripe grapevines holding a hooded falcon on her gloved hand beside nine golden pentacles."
+  },
+  {
+    "id": 73,
+    "name": "Ten of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["continuity", "heritage", "stewardship"],
+    "upright": "Things built thoughtfully outlast a single busy week and shelter people who come after us. In tarot tradition, this card honors durable traditions, family roots, and shared stewardship of home and livelihood. Notice what steady habits or kindnesses you are passing along in ordinary daily life.",
+    "reversed": "Old family expectations or rigid habits can feel heavy when they no longer fit the present generation. Short-term shortcuts may also be straining something meant to last. Keeping the best of your roots while updating the rest honors continuity wisely.",
+    "question": "What durable value or everyday tradition do you want your steady habits to pass forward?",
+    "picture": "A white-bearded elder in an embroidered robe sits beneath a stone arch watching a couple, child, and two white dogs in a courtyard lined with ten pentacles."
+  },
+  {
+    "id": 74,
+    "name": "Page of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["study", "steadiness", "curiosity"],
+    "upright": "Treating a new skill like a careful student keeps frustration low and results reliably dependable. In tarot tradition, this Page brings grounded curiosity, practical study, and patient attention to essential basics. Taking clear notes and setting a sensible pace turns bright interest into useful habit.",
+    "reversed": "Procrastinating on practical basics or chasing lofty plans without learning the groundwork wastes good energy fast. Distractions easily pull focus away from quiet study. Picking one concrete chapter or simple errand gets you back on track.",
+    "question": "What practical topic or small project are you ready to study with beginner's patience?",
+    "picture": "A young figure in green clothing stands in a blooming meadow holding a golden pentacle delicately in both hands against plowed fields and distant hills."
+  },
+  {
+    "id": 75,
+    "name": "Knight of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["reliability", "routine", "thoroughness"],
+    "upright": "Showing up steadily even when early excitement fades is how big jobs quietly get finished on time. In tarot tradition, this Knight values thoroughness, dependable routines, and keeping promises made on busy days. A slow pace is not failure when every stone you set stays level.",
+    "reversed": "Stubborn routines can stiffen into ruts where caution keeps you from trying any better method at all. Feeling stuck in endless maintenance drains quiet motivation. Changing one small part of your daily path keeps reliability alive.",
+    "question": "Where is quiet, unglamorous consistency already carrying you farther than bursts of speed?",
+    "picture": "An armored knight sits astride a sturdy dark workhorse standing still beside freshly plowed furrows while holding a single golden pentacle forward."
+  },
+  {
+    "id": 76,
+    "name": "Queen of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["hospitality", "practicality", "care"],
+    "upright": "Making ordinary days comfortable takes thoughtful attention to warm meals, tidy corners, and steady daily pacing. In tarot tradition, this Queen blends practical resourcefulness with grounded kindness toward body and home. Caring for physical basics creates calm shelter for everything else you want to grow.",
+    "reversed": "Pouring all your practical energy into household logistics or other people's needs can leave you quietly depleted. Worrying excessively about tiny details steals ease from simple comforts. Letting one task stay imperfect frees space to rest.",
+    "question": "How can you offer yourself the same practical, comforting care you naturally extend to others?",
+    "picture": "A crowned queen sits on a carved stone throne beneath flowering roses cradling a golden pentacle in her lap while a small rabbit leaps in the foreground grass."
+  },
+  {
+    "id": 77,
+    "name": "King of Pentacles",
+    "suit": "pentacles",
+    "keywords": ["stewardship", "stability", "patience"],
+    "upright": "Calm reliability grows out of knowing your craft, honoring your limits, and looking out for the long haul. In tarot tradition, this King represents steady stewardship, patience with slow growth, and grounded generosity. Building things carefully lets everyone around the table breathe a little easier.",
+    "reversed": "Measuring everything strictly by status or productivity flattens what makes life genuinely rich. Rigid resistance to new methods can also keep sturdy systems from adapting gently. Stepping away from work briefly reminds you what steadiness is actually for.",
+    "question": "How can you practice calm, generous stewardship with your time and energy this week?",
+    "picture": "A bearded king in grape-patterned robes sits on a bull-carved stone throne surrounded by lush vines and a castle behind him, resting a scepter and holding a pentacle."
+  }
+]

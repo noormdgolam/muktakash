@@ -1,0 +1,62 @@
+[
+  {
+    "house": 1,
+    "area": "Self and arrival",
+    "text": "In astrology tradition, the first house covers how you enter a room, your everyday bearing, and the direct lens through which you meet new days."
+  },
+  {
+    "house": 2,
+    "area": "Resources and steadiness",
+    "text": "Traditional astrology ties the second house to personal belongings, steady livelihood, practical skills, and the tangible things that keep daily life secure."
+  },
+  {
+    "house": 3,
+    "area": "Neighborhood and speech",
+    "text": "The third house points to short trips, siblings, close neighbors, daily errands, and how you gather information through casual talk and notes."
+  },
+  {
+    "house": 4,
+    "area": "Home and roots",
+    "text": "Astrology tradition links the fourth house with household shelter, family history, private life behind closed doors, and the roots you lean back on."
+  },
+  {
+    "house": 5,
+    "area": "Play and creation",
+    "text": "The fifth house reflects creative projects, simple joy, romance, games, children, and the things you make purely because they feel alive."
+  },
+  {
+    "house": 6,
+    "area": "Daily work and habits",
+    "text": "Traditional astrology associates the sixth house with everyday routines, steady chores, workplace craft, pets, and practical care for an ordinary week."
+  },
+  {
+    "house": 7,
+    "area": "Partnership and fairness",
+    "text": "The seventh house governs close one-to-one bonds, marriage, open agreements, and how you meet another person across the table as an equal."
+  },
+  {
+    "house": 8,
+    "area": "Shared trust and change",
+    "text": "In astrology tradition, the eighth house concerns shared resources, deep trust, inheritance, debts, and quiet turning points where something old shifts form."
+  },
+  {
+    "house": 9,
+    "area": "Study and wide horizons",
+    "text": "The ninth house covers long journeys, higher study, ethics, philosophy, and the broader map you build to make sense of unfamiliar worlds."
+  },
+  {
+    "house": 10,
+    "area": "Vocation and public role",
+    "text": "Astrology links the tenth house with public reputation, long-term calling, visible craft, and the steadiness people come to recognize your name for."
+  },
+  {
+    "house": 11,
+    "area": "Friends and community",
+    "text": "The eleventh house speaks to chosen circles, loyal allies, clubs, shared causes, and hopeful plans built alongside people who share your outlook."
+  },
+  {
+    "house": 12,
+    "area": "Solitude and rest",
+    "text": "Traditional astrology connects the twelfth house with quiet retreat, sleep, unseen habits, gentle release, and things simmering softly behind busy daylight."
+  }
+]

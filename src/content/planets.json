@@ -1,0 +1,62 @@
+[
+  {
+    "body": "Sun",
+    "theme": "In astrology tradition, the Sun stands for core vitality, steady identity, and how you step forward in daylight.",
+    "transit": "When the Sun highlights part of your chart, everyday attention turns naturally toward clarity, honest expression, and showing up visibly in daily work.",
+    "retro": null
+  },
+  {
+    "body": "Moon",
+    "theme": "Astrology links the Moon with passing moods, physical comfort, old habits, and what quietly helps you feel safe.",
+    "transit": "Lunar transits pass quickly over two or three days, coloring your mood with shifting feelings, vivid sleep, and ordinary domestic needs.",
+    "retro": null
+  },
+  {
+    "body": "Mercury",
+    "theme": "Mercury represents everyday speech, reading, small errands, curiosity, and how you sort facts into plain sentences.",
+    "transit": "An active Mercury transit often brings lively phone calls, fresh notes, quick schedule adjustments, and everyday details asking for a careful second look.",
+    "retro": "Retrograde motion is an optical effect seen from Earth as inner or outer orbits lap one another. In astrology tradition, Mercury retrograde invites slowing down to recheck schedules, messages, and half-heard plans."
+  },
+  {
+    "body": "Venus",
+    "theme": "Traditional astrology connects Venus with affection, shared pleasure, quiet harmony, taste, and what you genuinely value.",
+    "transit": "When Venus moves across a sensitive point, small kindnesses, warm company, and simple beauty become easier to notice and offer.",
+    "retro": "Retrograde is purely an optical effect seen from Earth, not a planet reversing in space. Astrology tradition treats Venus retrograde as a quiet stretch to review close loyalties, tastes, and unspoken expectations."
+  },
+  {
+    "body": "Mars",
+    "theme": "Mars symbolizes drive, physical energy, direct boundaries, courage to start, and how you handle friction or heat.",
+    "transit": "A Mars transit tends to sharpen focus, stir restless initiative, and push delayed chores or frank talks off the shelf.",
+    "retro": "Seen from Earth, Mars appears to loop backward as our faster orbit passes it, an ordinary optical effect. Traditional astrology reads this interval as a cue to pace effort and check where anger leaks energy."
+  },
+  {
+    "body": "Jupiter",
+    "theme": "In astrology tradition, Jupiter points to breadth, optimism, learning, generosity, and trusting room to grow further.",
+    "transit": "When Jupiter visits part of your chart, curiosity widens and ordinary opportunities for study, travel, or generous exchange feel noticeably closer at hand.",
+    "retro": "Jupiter retrograde is an optical effect seen from Earth when Earth overtakes the giant planet on the inside track. Astrology often views these months as useful for digesting big plans rather than stretching further."
+  },
+  {
+    "body": "Saturn",
+    "theme": "Saturn stands for patient structure, honest limits, time, craft, and keeping promises long after novelty wears thin.",
+    "transit": "During a Saturn transit, loose habits get tested quietly over time, nudging you to build sturdier daily routines and drop wasted weight.",
+    "retro": "Like every planetary retrograde, Saturn looping backward is an optical effect seen from Earth's moving orbit. Tradition reads Saturn retrograde as a season to inspect quiet commitments and repair weak foundations."
+  },
+  {
+    "body": "Uranus",
+    "theme": "Modern astrology links Uranus with sudden insight, originality, independence, and breaking out of stale, tight routines.",
+    "transit": "An active Uranus transit often coincides with sudden restlessness, surprising detours in plans, and wanting fresher air inside stale daily habits.",
+    "retro": "Uranus retrograde is an optical effect seen from Earth as our orbit swings past the distant outer planet. Many astrologers treat this span as inward reflection on where change is simmering privately."
+  },
+  {
+    "body": "Neptune",
+    "theme": "Neptune represents imagination, porous empathy, longing, music, and places where sharp edges soften into mist.",
+    "transit": "When Neptune touches a chart point, sharp boundaries can feel blurry for a while as creative sensitivity and quiet compassion deepen gently.",
+    "retro": "Neptune retrograde is simply an optical effect seen from Earth, caused by differing orbital speeds around the Sun. Astrology tradition treats these months as fog lifting slightly so wishful thinking meets clearer daylight."
+  },
+  {
+    "body": "Pluto",
+    "theme": "Modern astrology associates Pluto with deep change, hidden honesty, letting outgrown shells crumble, and steady renewal.",
+    "transit": "A slow Pluto transit marks long, quiet seasons where superficial fixes stop working cleanly and deeper honesty with yourself becomes unavoidable.",
+    "retro": "Pluto retrograde is an optical effect seen from Earth as our faster orbit laps the distant dwarf planet. Astrological tradition views this quiet stretch as internal composting before visible changes settle."
+  }
+]

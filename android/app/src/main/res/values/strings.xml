@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Muktakash</string>
+    <string name="title_activity_main">Muktakash</string>
+    <string name="package_name">io.github.noormdgolam.muktakash</string>
+    <string name="custom_url_scheme">io.github.noormdgolam.muktakash</string>
+    <string name="sound_channel">Sound</string>
+    <string name="sound_playing">Playing. The screen may go off.</string>
+    <string name="sound_stop">Stop</string>
+</resources>

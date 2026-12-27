@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "water",
+    "name": "Water",
+    "match": [
+      "water",
+      "waters",
+      "drinking water"
+    ],
+    "group": "nature",
+    "readings": [
+      "Clear water might bring back the relief of finding exactly what you needed.",
+      "Perhaps you know that feeling of trying to gather up words that just spilled out."
+    ],
+    "ask": "What did you want to do with the water?"
+  },
+  {
+    "id": "sea",
+    "name": "Sea",
+    "match": [
+      "sea",
+      "seas",
+      "ocean",
+      "oceans"
+    ],
+    "group": "nature",
+    "readings": [
+      "An open sea might give you room to imagine a less crowded life.",
+      "You may recognize the pull of a schedule you have little say in setting."
+    ],
+    "ask": "Where were you in relation to the shore?"
+  },
+  {
+    "id": "flood",
+    "name": "Flood",
+    "match": [
+      "flood",
+      "floods",
+      "flooded",
+      "flooding"
+    ],
+    "group": "event",
+    "readings": [
+      "Rising water could resemble the way several demands have landed on you together.",
+      "If you rescued just one thing, perhaps its value to you came as a surprise."
+    ],
+    "ask": "What did you notice as the water rose?"
+  },
+  {
+    "id": "flying",
+    "name": "Flying",
+    "match": [
+      "fly",
+      "flies",
+      "flew",
+      "flown",
+      "flying"
+    ],
+    "group": "action",
+    "readings": [
+      "Lifting off easily might capture your delight in a skill that finally feels natural.",
+      "From this high up, even a familiar disagreement may look small enough to set aside."
+    ],
+    "ask": "How much say did you have in where you landed?"
+  },
+  {
+    "id": "falling",
+    "name": "Falling",
+    "match": [
+      "fall",
+      "falls",
+      "fell",
+      "fallen",
+      "falling"
+    ],
+    "group": "action",
+    "readings": [
+      "A sudden drop could recall a moment when the rules changed underneath you.",
+      "Letting yourself fall might be a way of imagining trust in someone below."
+    ],
+    "ask": "What was happening just before you fell?"
+  },
+  {
+    "id": "teeth",
+    "name": "Teeth",
+    "match": [
+      "tooth",
+      "teeth",
+      "molar",
+      "molars"
+    ],
+    "group": "body",
+    "readings": [
+      "A loose tooth might take you back to the strange pride of growing up.",
+      "Trying to hide a gap could reflect unease about speaking in front of others."
+    ],
+    "ask": "Who could see what was happening to your teeth?"
+  },
+  {
+    "id": "being-chased",
+    "name": "Being chased",
+    "match": [
+      "being chased",
+      "chased",
+      "chasing me",
+      "chases me",
+      "pursued",
+      "after me"
+    ],
+    "group": "action",
+    "readings": [
+      "A close pursuit might resemble a deadline that follows you into your evenings.",
+      "Outwitting a pursuer could let you try out your own resourcefulness under pressure."
+    ],
+    "ask": "What did you know about whoever was behind you?"
+  },
+  {
+    "id": "house",
+    "name": "House",
+    "match": [
+      "house",
+      "houses",
+      "home",
+      "homes"
+    ],
+    "group": "place",
+    "readings": [
+      "Step back into your childhood kitchen and you may find yourself playing an old family role.",
+      "Choosing where to put things might reflect a wish to arrange life your way."
+    ],
+    "ask": "Which part of the house felt most like yours?"
+  },
+  {
+    "id": "unknown-room",
+    "name": "Unknown room",
+    "match": [
+      "unknown room",
+      "unknown rooms",
+      "hidden room",
+      "hidden rooms",
+      "secret room",
+      "extra room",
+      "unfamiliar room",
+      "new room"
+    ],
+    "group": "place",
+    "readings": [
+      "An extra room might suggest time or space for an interest you set aside.",
+      "Finding signs of another occupant could stir questions about how well you know someone."
+    ],
+    "ask": "What was the first detail you saw inside?"
+  },
+  {
+    "id": "school",
+    "name": "School",
+    "match": [
+      "school",
+      "schools",
+      "classroom",
+      "classrooms",
+      "high school"
+    ],
+    "group": "place",
+    "readings": [
+      "A familiar classroom might bring back the pleasure of learning alongside other people.",
+      "Looking for a seat could echo your uncertainty about fitting into a new group."
+    ],
+    "ask": "How old did you feel at school?"
+  },
+  {
+    "id": "exam",
+    "name": "Exam",
+    "match": [
+      "exam",
+      "exams",
+      "test",
+      "tests",
+      "examination",
+      "quiz"
+    ],
+    "group": "event",
+    "readings": [
+      "Perhaps somebody expects an answer from you before you even understand the question.",
+      "Knowing every answer could recall the satisfaction of coming prepared for a challenge."
+    ],
+    "ask": "Whose opinion mattered to you when the exam ended?"
+  },
+  {
+    "id": "late",
+    "name": "Late",
+    "match": [
+      "late",
+      "running late",
+      "too late",
+      "overdue"
+    ],
+    "group": "event",
+    "readings": [
+      "Rushing toward an appointment could echo the strain of keeping several commitments at once.",
+      "If missing the start brought relief, perhaps you wanted a reason to stay home."
+    ],
+    "ask": "What did you imagine was happening without you?"
+  },
+  {
+    "id": "baby",
+    "name": "Baby",
+    "match": [
+      "baby",
+      "babies",
+      "infant",
+      "infants",
+      "newborn",
+      "newborns"
+    ],
+    "group": "people",
+    "readings": [
+      "Holding a baby might bring out your tenderness toward something still taking shape.",
+      "An infant passed from arm to arm could raise questions about who shares your responsibilities."
+    ],
+    "ask": "What did the baby seem to need from you?"
+  },
+  {
+    "id": "death",
+    "name": "Death",
+    "match": [
+      "death",
+      "deaths",
+      "die",
+      "dies",
+      "died",
+      "dying",
+      "dead"
+    ],
+    "group": "event",
+    "readings": [
+      "A death in a dream might give you time with grief you seldom mention.",
+      "The finality of the scene could echo your feelings about a chapter closing."
+    ],
+    "ask": "What feeling stayed with you when you woke up?"
+  },
+  {
+    "id": "snake",
+    "name": "Snake",
+    "match": [
+      "snake",
+      "snakes",
+      "serpent",
+      "serpents",
+      "cobra",
+      "cobras"
+    ],
+    "group": "animal",
+    "readings": [
+      "Watching a snake shed its skin might remind you of outgrowing an old role.",
+      "In unfamiliar surroundings, you may feel alert to every rustle in the grass."
+    ],
+    "ask": "How did you respond when the snake moved?"
+  },
+  {
+    "id": "dog",
+    "name": "Dog",
+    "match": [
+      "dog",
+      "dogs",
+      "puppy",
+      "puppies",
+      "hound",
+      "hounds"
+    ],
+    "group": "animal",
+    "readings": [
+      "Perhaps you miss a welcome so enthusiastic that you barely get through the door.",
+      "A barking dog could draw your attention to a boundary you want respected."
+    ],
+    "ask": "How familiar did the dog seem to you?"
+  },
+  {
+    "id": "cat",
+    "name": "Cat",
+    "match": [
+      "cat",
+      "cats",
+      "kitten",
+      "kittens"
+    ],
+    "group": "animal",
+    "readings": [
+      "A cat settling beside you might stand for company that asks very little.",
+      "Following a cat through a fence could reflect your curiosity about a neighbor's world."
+    ],
+    "ask": "Who chose how close you got?"
+  },
+  {
+    "id": "bird",
+    "name": "Bird",
+    "match": [
+      "bird",
+      "birds",
+      "songbird",
+      "songbirds",
+      "fledgling",
+      "fledglings"
+    ],
+    "group": "animal",
+    "readings": [
+      "Birdsong might call up a particular morning or a place you once lived.",
+      "You may recognize the frustration of seeing a way out through a closed window."
+    ],
+    "ask": "What drew your attention to the bird?"
+  },
+  {
+    "id": "fire",
+    "name": "Fire",
+    "match": [
+      "fire",
+      "fires",
+      "flame",
+      "flames",
+      "bonfire",
+      "wildfire"
+    ],
+    "group": "nature",
+    "readings": [
+      "Gathering around a fire could recall a circle where you felt welcome.",
+      "Flames racing ahead might resemble an argument that grew faster than you expected."
+    ],
+    "ask": "What distance from the fire felt right to you?"
+  },
+  {
+    "id": "bridge",
+    "name": "Bridge",
+    "match": [
+      "bridge",
+      "bridges",
+      "footbridge",
+      "footbridges"
+    ],
+    "group": "place",
+    "readings": [
+      "A narrow crossing might capture the care you bring to a delicate conversation.",
+      "Meeting halfway may be just the compromise you would like someone to offer."
+    ],
+    "ask": "What could you see on the other side?"
+  },
+  {
+    "id": "train",
+    "name": "Train",
+    "match": [
+      "train",
+      "trains",
+      "locomotive",
+      "locomotives",
+      "freight train"
+    ],
+    "group": "object",
+    "readings": [
+      "After a week of making decisions, you may welcome a route somebody else has planned.",
+      "Watching cars pass might echo a sense that others are moving ahead without you."
+    ],
+    "ask": "Where did you think the train was going?"
+  },
+  {
+    "id": "car",
+    "name": "Car",
+    "match": [
+      "car",
+      "cars",
+      "automobile",
+      "automobiles",
+      "sedan",
+      "sedans"
+    ],
+    "group": "object",
+    "readings": [
+      "The driver's seat might bring up how much direction you want in a shared project.",
+      "A crowded back seat could return you to the close quarters of family trips."
+    ],
+    "ask": "Who had a say in the route you took?"
+  },
+  {
+    "id": "phone",
+    "name": "Phone",
+    "match": [
+      "phone",
+      "phones",
+      "cell phone",
+      "cell phones",
+      "telephone",
+      "telephones",
+      "smartphone",
+      "smartphones"
+    ],
+    "group": "object",
+    "readings": [
+      "A ringing phone might carry the anticipation of hearing from someone you miss.",
+      "Perhaps you would like an excuse to be out of reach for a while."
+    ],
+    "ask": "Who did you hope was on the line?"
+  },
+  {
+    "id": "door",
+    "name": "Door",
+    "match": [
+      "door",
+      "doors",
+      "doorway",
+      "doorways",
+      "front door"
+    ],
+    "group": "object",
+    "readings": [
+      "A closed door could represent a little privacy you would like to claim.",
+      "Holding a door open might reflect the welcome you hope to extend to someone."
+    ],
+    "ask": "Which side of the door did you want to be on?"
+  },
+  {
+    "id": "key",
+    "name": "Key",
+    "match": [
+      "key",
+      "keys",
+      "house key",
+      "car keys"
+    ],
+    "group": "object",
+    "readings": [
+      "Receiving a key might recall the first time someone trusted you with responsibility.",
+      "One key after another, you may be rehearsing the patience of solving a stubborn problem."
+    ],
+    "ask": "What did you expect the key to open?"
+  },
+  {
+    "id": "money",
+    "name": "Money",
+    "match": [
+      "money",
+      "cash",
+      "coin",
+      "coins",
+      "banknote",
+      "banknotes"
+    ],
+    "group": "object",
+    "readings": [
+      "Dividing coins could bring up your sense of fairness in a shared task.",
+      "Finding cash in an old pocket might recall the delight of an unexpected gift."
+    ],
+    "ask": "Whose money did you think it was?"
+  },
+  {
+    "id": "mirror",
+    "name": "Mirror",
+    "match": [
+      "mirror",
+      "mirrors",
+      "looking glass",
+      "full length mirror"
+    ],
+    "group": "object",
+    "readings": [
+      "An unfamiliar reflection might echo a recent change in how you see yourself.",
+      "Sharing a mirror could bring to mind the habits you picked up from someone close."
+    ],
+    "ask": "What detail in the glass held your gaze?"
+  },
+  {
+    "id": "stairs",
+    "name": "Stairs",
+    "match": [
+      "stairs",
+      "stair",
+      "staircase",
+      "staircases",
+      "stairway",
+      "stairways"
+    ],
+    "group": "place",
+    "readings": [
+      "A long climb could reflect how much work you see ahead of you.",
+      "Sitting on the landing might suggest a welcome pause between two busy places."
+    ],
+    "ask": "What changed as you moved between floors?"
+  },
+  {
+    "id": "lost",
+    "name": "Lost",
+    "match": [
+      "lost",
+      "got lost",
+      "getting lost",
+      "couldn't find my way",
+      "lost my way"
+    ],
+    "group": "event",
+    "readings": [
+      "Losing your bearings might resemble starting a role without anyone to guide you.",
+      "Perhaps getting turned around gave you a rare afternoon without a schedule."
+    ],
+    "ask": "What landmark did you look for first?"
+  },
+  {
+    "id": "naked",
+    "name": "Naked",
+    "match": [
+      "naked",
+      "nude",
+      "undressed",
+      "unclothed",
+      "without clothes"
+    ],
+    "group": "body",
+    "readings": [
+      "Standing bare before a crowd might echo your unease about sharing something personal.",
+      "Moving freely without clothes could suggest relief at leaving a uniform or role behind."
+    ],
+    "ask": "How did other people's reactions compare with yours?"
+  },
+  {
+    "id": "ex",
+    "name": "Ex",
+    "match": [
+      "ex",
+      "exes",
+      "former partner",
+      "ex boyfriend",
+      "ex girlfriend",
+      "ex husband",
+      "ex wife"
+    ],
+    "group": "people",
+    "readings": [
+      "You may miss who you were back then, even if the relationship feels firmly in the past.",
+      "An unfinished conversation could give you room to try words you once held back."
+    ],
+    "ask": "What part of that time came back most clearly?"
+  },
+  {
+    "id": "mother",
+    "name": "Mother",
+    "match": [
+      "mother",
+      "mothers",
+      "mom",
+      "moms",
+      "mama",
+      "mommy",
+      "mum"
+    ],
+    "group": "people",
+    "readings": [
+      "Your mother's voice could recall an expression you now hear in your own speech.",
+      "Looking after her might bring up how the balance of care has shifted."
+    ],
+    "ask": "What felt familiar about the way you were together?"
+  },
+  {
+    "id": "father",
+    "name": "Father",
+    "match": [
+      "father",
+      "fathers",
+      "dad",
+      "dads",
+      "papa",
+      "daddy"
+    ],
+    "group": "people",
+    "readings": [
+      "Working beside your father might stir memories of how you learned a practical skill.",
+      "Waiting for his reaction could echo a wish for approval you still carry."
+    ],
+    "ask": "What did you want your father to notice?"
+  },
+  {
+    "id": "grandparent",
+    "name": "Grandparent",
+    "match": [
+      "grandparent",
+      "grandparents",
+      "grandmother",
+      "grandfather",
+      "grandma",
+      "grandpa",
+      "granny",
+      "granddad"
+    ],
+    "group": "people",
+    "readings": [
+      "A visit with a grandparent might bring a family custom back within reach.",
+      "If they looked young, perhaps you wonder what they were like at your age."
+    ],
+    "ask": "What would you like to ask them about that scene?"
+  },
+  {
+    "id": "stranger",
+    "name": "Stranger",
+    "match": [
+      "stranger",
+      "strangers",
+      "unknown person",
+      "someone i didn't know"
+    ],
+    "group": "people",
+    "readings": [
+      "A stranger's kindness could recall the ease of confiding in someone outside your circle.",
+      "An unreadable face might reflect uncertainty about the reception you expect somewhere new."
+    ],
+    "ask": "What impression did the stranger leave with you?"
+  },
+  {
+    "id": "wedding",
+    "name": "Wedding",
+    "match": [
+      "wedding",
+      "weddings",
+      "getting married",
+      "got married",
+      "marriage ceremony"
+    ],
+    "group": "event",
+    "readings": [
+      "Making vows in public might bring up a commitment you want others to witness.",
+      "Perhaps a gap in the crowd brought home how much you miss one particular guest."
+    ],
+    "ask": "Which part of the wedding mattered most to you?"
+  },
+  {
+    "id": "mosque",
+    "name": "Mosque",
+    "match": [
+      "mosque",
+      "mosques",
+      "masjid",
+      "masjids"
+    ],
+    "group": "place",
+    "readings": [
+      "Joining a row in prayer might recall the comfort of moving together with others.",
+      "In a busy neighborhood, you may long for the stillness of a quiet courtyard."
+    ],
+    "ask": "What did you hear as you approached the mosque?"
+  },
+  {
+    "id": "church",
+    "name": "Church",
+    "match": [
+      "church",
+      "churches",
+      "chapel",
+      "chapels",
+      "cathedral",
+      "cathedrals"
+    ],
+    "group": "place",
+    "readings": [
+      "A familiar hymn could bring back people you once stood beside each week.",
+      "An empty church might offer you a private place to consider a difficult question."
+    ],
+    "ask": "Where did you feel drawn to stand or sit?"
+  },
+  {
+    "id": "temple",
+    "name": "Temple",
+    "match": [
+      "temple",
+      "temples",
+      "mandir",
+      "mandirs"
+    ],
+    "group": "place",
+    "readings": [
+      "Visiting a temple could bring to mind a journey your family made together.",
+      "Leaving an offering might express gratitude you have found hard to put into words."
+    ],
+    "ask": "What caught your attention at the entrance?"
+  },
+  {
+    "id": "rain",
+    "name": "Rain",
+    "match": [
+      "rain",
+      "rains",
+      "rained",
+      "raining",
+      "drizzle",
+      "downpour",
+      "rainfall"
+    ],
+    "group": "nature",
+    "readings": [
+      "Rain on a roof might bring you the pleasure of having nowhere to go.",
+      "A sudden downpour could recall the surprise of seeing carefully laid plans change."
+    ],
+    "ask": "What did you do when the rain started?"
+  },
+  {
+    "id": "moon",
+    "name": "Moon",
+    "match": [
+      "moon",
+      "moons",
+      "moonlight",
+      "full moon",
+      "crescent moon"
+    ],
+    "group": "nature",
+    "readings": [
+      "A bright moon might recall a late walk when you had the street to yourself.",
+      "Looking up together could suggest a connection you feel with someone far away."
+    ],
+    "ask": "What could you see by the light of the moon?"
+  },
+  {
+    "id": "sun",
+    "name": "Sun",
+    "match": [
+      "sun",
+      "suns",
+      "sunlight",
+      "sunshine"
+    ],
+    "group": "nature",
+    "readings": [
+      "A sunny patch might bring back a spot where you liked to linger.",
+      "If the glare bothered you, perhaps you have had enough time in the spotlight."
+    ],
+    "ask": "What did you find yourself doing in the sunlight?"
+  },
+  {
+    "id": "stars",
+    "name": "Stars",
+    "match": [
+      "star",
+      "stars",
+      "starlight",
+      "constellation",
+      "constellations"
+    ],
+    "group": "nature",
+    "readings": [
+      "Picking out a constellation might reflect your pleasure in finding connections among scattered details.",
+      "A sky crowded with stars could give you a sense of your own smallness."
+    ],
+    "ask": "Which part of the sky did you keep looking at?"
+  },
+  {
+    "id": "kite",
+    "name": "Kite",
+    "match": [
+      "kite",
+      "kites",
+      "kite string",
+      "flying a kite"
+    ],
+    "group": "object",
+    "readings": [
+      "Letting out string could resemble giving someone you love more room to explore.",
+      "A kite caught in branches might recall the abrupt end of a playful afternoon."
+    ],
+    "ask": "How did the pull of the string feel in your hand?"
+  },
+  {
+    "id": "boat",
+    "name": "Boat",
+    "match": [
+      "boat",
+      "boats",
+      "ship",
+      "ships",
+      "canoe",
+      "canoes",
+      "ferry",
+      "ferries"
+    ],
+    "group": "object",
+    "readings": [
+      "Rowing together might draw your attention to the rhythm of a working partnership.",
+      "For once, perhaps you would like to let the current choose your destination."
+    ],
+    "ask": "What kept the boat moving?"
+  },
+  {
+    "id": "river",
+    "name": "River",
+    "match": [
+      "river",
+      "rivers",
+      "stream",
+      "streams",
+      "creek",
+      "creeks"
+    ],
+    "group": "nature",
+    "readings": [
+      "A strong current might resemble the momentum of events already underway around you.",
+      "Recognizing a bend could take you back to a place you know by heart."
+    ],
+    "ask": "Which way were you moving in relation to the current?"
+  },
+  {
+    "id": "forest",
+    "name": "Forest",
+    "match": [
+      "forest",
+      "forests",
+      "woods",
+      "woodland",
+      "woodlands",
+      "jungle"
+    ],
+    "group": "nature",
+    "readings": [
+      "A canopy overhead might give you the shelter you miss in an open space.",
+      "Many similar paths could mirror the difficulty of choosing among equally appealing options."
+    ],
+    "ask": "What helped you find your way among the trees?"
+  },
+  {
+    "id": "mountain",
+    "name": "Mountain",
+    "match": [
+      "mountain",
+      "mountains",
+      "peak",
+      "peaks",
+      "mountaintop",
+      "summit"
+    ],
+    "group": "nature",
+    "readings": [
+      "A peak in the distance might give shape to an ambition you seldom discuss.",
+      "Looking back down the slope could invite you to appreciate the ground already covered."
+    ],
+    "ask": "Where on the mountain did you want to stop?"
+  },
+  {
+    "id": "food",
+    "name": "Food",
+    "match": [
+      "food",
+      "foods",
+      "meal",
+      "meals",
+      "lunch",
+      "dinner",
+      "breakfast",
+      "snack"
+    ],
+    "group": "object",
+    "readings": [
+      "A meal set out for you could bring up the pleasure of receiving care.",
+      "A taste you cannot quite place may belong to a meal you ate long ago."
+    ],
+    "ask": "Who had a place at the table with you?"
+  },
+  {
+    "id": "blood",
+    "name": "Blood",
+    "match": [
+      "blood",
+      "bleed",
+      "bleeds",
+      "bled",
+      "bleeding",
+      "bloody"
+    ],
+    "group": "body",
+    "readings": [
+      "Seeing blood could bring back a moment when you wanted someone to help quickly.",
+      "A stain you kept covering might resemble a private worry you find hard to hide."
+    ],
+    "ask": "What was your first impulse when you saw the blood?"
+  },
+  {
+    "id": "weapon",
+    "name": "Weapon",
+    "match": [
+      "weapon",
+      "weapons",
+      "gun",
+      "guns",
+      "sword",
+      "swords",
+      "knife",
+      "knives"
+    ],
+    "group": "object",
+    "readings": [
+      "A weapon within reach might express a wish to feel less defenseless in a dispute.",
+      "Putting it down could reflect your interest in finding a gentler way through conflict."
+    ],
+    "ask": "What choices seemed open to you in that moment?"
+  },
+  {
+    "id": "tree",
+    "name": "Tree",
+    "match": [
+      "tree",
+      "trees",
+      "oak",
+      "oaks",
+      "pine tree"
+    ],
+    "group": "nature",
+    "readings": [
+      "A sturdy trunk might remind you of someone you have leaned on for years.",
+      "New leaves on an old tree could echo your surprise at a returning interest."
+    ],
+    "ask": "What did you notice about the branches?"
+  },
+  {
+    "id": "flower",
+    "name": "Flower",
+    "match": [
+      "flower",
+      "flowers",
+      "blossom",
+      "blossoms",
+      "rose",
+      "roses"
+    ],
+    "group": "nature",
+    "readings": [
+      "A single bloom could call up the person you would like to give it to.",
+      "Flowers growing through cracks might recall a small pleasure in an unlikely place."
+    ],
+    "ask": "What color or scent do you remember?"
+  },
+  {
+    "id": "snow",
+    "name": "Snow",
+    "match": [
+      "snow",
+      "snowed",
+      "snowing",
+      "snowfall",
+      "snowflakes"
+    ],
+    "group": "nature",
+    "readings": [
+      "A fresh blanket of snow might suggest the quiet you crave after a gathering.",
+      "You may be piecing together a story from the few traces someone left behind."
+    ],
+    "ask": "What did the snow cover or reveal?"
+  },
+  {
+    "id": "ice",
+    "name": "Ice",
+    "match": [
+      "ice",
+      "icy",
+      "icicle",
+      "icicles"
+    ],
+    "group": "nature",
+    "readings": [
+      "You may know a subject that calls for choosing each word with care.",
+      "Sliding across a frozen pond could bring back the thrill of effortless movement."
+    ],
+    "ask": "How did you judge where to step?"
+  },
+  {
+    "id": "wind",
+    "name": "Wind",
+    "match": [
+      "wind",
+      "winds",
+      "windy",
+      "gust",
+      "gusts",
+      "breeze"
+    ],
+    "group": "nature",
+    "readings": [
+      "A breeze at your back might suggest help you barely noticed at the time.",
+      "Trying to speak into the wind could echo your frustration at going unheard."
+    ],
+    "ask": "What did the wind carry toward you?"
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud",
+    "match": [
+      "cloud",
+      "clouds",
+      "cloudy",
+      "overcast"
+    ],
+    "group": "nature",
+    "readings": [
+      "Shapes forming overhead could reflect how much you enjoy making up stories.",
+      "Clouds covering a view might recall a time you had only partial information."
+    ],
+    "ask": "What changed on the ground as the clouds moved?"
+  },
+  {
+    "id": "fog",
+    "name": "Fog",
+    "match": [
+      "fog",
+      "foggy",
+      "mist",
+      "misty"
+    ],
+    "group": "nature",
+    "readings": [
+      "A short stretch of visible road could suggest taking one decision at a time.",
+      "Mist around familiar buildings might reflect your pleasure in seeing home with fresh eyes."
+    ],
+    "ask": "What came into focus first?"
+  },
+  {
+    "id": "lightning",
+    "name": "Lightning",
+    "match": [
+      "lightning",
+      "lightning bolt",
+      "lightning bolts"
+    ],
+    "group": "nature",
+    "readings": [
+      "A brief flash might recall how quickly you recognized a face in a crowd.",
+      "Counting until the thunder could reflect your wish to gauge how close trouble feels."
+    ],
+    "ask": "What appeared in the flash?"
+  },
+  {
+    "id": "desert",
+    "name": "Desert",
+    "match": [
+      "desert",
+      "deserts",
+      "dune",
+      "dunes"
+    ],
+    "group": "nature",
+    "readings": [
+      "There may be something restful for you in seeing all the way to the horizon.",
+      "Searching for shade could draw attention to how far apart your breaks feel."
+    ],
+    "ask": "What did you carry across the sand?"
+  },
+  {
+    "id": "island",
+    "name": "Island",
+    "match": [
+      "island",
+      "islands",
+      "isle",
+      "isles"
+    ],
+    "group": "nature",
+    "readings": [
+      "A small island could represent a retreat you would like to keep for yourself.",
+      "Watching a distant boat pass might recall feeling left out of a group."
+    ],
+    "ask": "How did you feel about the distance to shore?"
+  },
+  {
+    "id": "cave",
+    "name": "Cave",
+    "match": [
+      "cave",
+      "caves",
+      "cavern",
+      "caverns"
+    ],
+    "group": "nature",
+    "readings": [
+      "A sheltered hollow might bring back a secret hiding place you loved as a child.",
+      "Hearing your own echo could reflect a longing for a different voice to answer."
+    ],
+    "ask": "What made you venture farther or turn back?"
+  },
+  {
+    "id": "lake",
+    "name": "Lake",
+    "match": [
+      "lake",
+      "lakes",
+      "pond",
+      "ponds"
+    ],
+    "group": "nature",
+    "readings": [
+      "A still surface might give you an image of the quiet you enjoy alone.",
+      "Ripples spreading outward could suggest your curiosity about the reach of a small gesture."
+    ],
+    "ask": "What disturbed the surface of the lake?"
+  },
+  {
+    "id": "wave",
+    "name": "Wave",
+    "match": [
+      "wave",
+      "waves",
+      "tidal wave",
+      "tsunami",
+      "surf"
+    ],
+    "group": "nature",
+    "readings": [
+      "A towering wave could capture the size of a feeling that surprised you.",
+      "Riding a swell might recall the pleasure of getting your timing just right."
+    ],
+    "ask": "Where were you when the wave broke?"
+  },
+  {
+    "id": "waterfall",
+    "name": "Waterfall",
+    "match": [
+      "waterfall",
+      "waterfalls",
+      "cascade",
+      "cascades"
+    ],
+    "group": "nature",
+    "readings": [
+      "A roaring waterfall might offer a place where nobody could overhear your words.",
+      "Watching water tumble over a ledge could echo your excitement before a big leap."
+    ],
+    "ask": "How close did you get to the spray?"
+  },
+  {
+    "id": "rainbow",
+    "name": "Rainbow",
+    "match": [
+      "rainbow",
+      "rainbows",
+      "double rainbow"
+    ],
+    "group": "nature",
+    "readings": [
+      "Unexpected color might remind you of a lovely detail in an otherwise difficult day.",
+      "Pointing out a rainbow could reflect your wish to share a fleeting experience."
+    ],
+    "ask": "Who did you want beside you for that view?"
+  },
+  {
+    "id": "sunrise",
+    "name": "Sunrise",
+    "match": [
+      "sunrise",
+      "dawn",
+      "daybreak",
+      "sun rose"
+    ],
+    "group": "nature",
+    "readings": [
+      "First light might return you to the hush before the rest of your household wakes.",
+      "An approaching dawn could bring up your reluctance to end a long conversation."
+    ],
+    "ask": "What were you doing while the sky grew lighter?"
+  },
+  {
+    "id": "sunset",
+    "name": "Sunset",
+    "match": [
+      "sunset",
+      "sunsets",
+      "dusk",
+      "sundown",
+      "twilight"
+    ],
+    "group": "nature",
+    "readings": [
+      "Fading daylight could echo the bittersweet end of a visit you had anticipated.",
+      "A fiery horizon might recall a moment when you stopped working just to look."
+    ],
+    "ask": "What did you want to finish before dark?"
+  },
+  {
+    "id": "mud",
+    "name": "Mud",
+    "match": [
+      "mud",
+      "muddy",
+      "mud puddle"
+    ],
+    "group": "nature",
+    "readings": [
+      "Heavy mud on your shoes might suggest how much effort ordinary tasks sometimes take.",
+      "Perhaps you miss being allowed to get your clothes dirty just for fun."
+    ],
+    "ask": "How much did you mind getting dirty?"
+  },
+  {
+    "id": "stone",
+    "name": "Stone",
+    "match": [
+      "stone",
+      "stones",
+      "rock",
+      "rocks",
+      "pebble",
+      "pebbles",
+      "boulder",
+      "boulders"
+    ],
+    "group": "nature",
+    "readings": [
+      "A smooth pebble in your pocket could stand for a small, familiar comfort.",
+      "Moving a boulder might reflect a task you would like to share with others."
+    ],
+    "ask": "What did you notice about the stone's weight?"
+  },
+  {
+    "id": "grass",
+    "name": "Grass",
+    "match": [
+      "grass",
+      "grassy",
+      "lawn",
+      "lawns"
+    ],
+    "group": "nature",
+    "readings": [
+      "Bare feet on grass might recall the first free afternoon of a school break.",
+      "An overgrown lawn could bring up your feelings about a neighbor's expectations."
+    ],
+    "ask": "What was hidden among the blades?"
+  },
+  {
+    "id": "seed",
+    "name": "Seed",
+    "match": [
+      "seed",
+      "seeds",
+      "seedling",
+      "seedlings"
+    ],
+    "group": "nature",
+    "readings": [
+      "Saving seeds could reflect your wish to carry a favorite custom into another year.",
+      "This may be how progress looks when you are the only one checking each morning."
+    ],
+    "ask": "Where did you want the seeds to grow?"
+  },
+  {
+    "id": "horse",
+    "name": "Horse",
+    "match": [
+      "horse",
+      "horses",
+      "pony",
+      "ponies",
+      "mare",
+      "foal"
+    ],
+    "group": "animal",
+    "readings": [
+      "Keeping pace with a horse might capture your enjoyment of a demanding partnership.",
+      "Perhaps you know that restless feeling of being ready well before everyone else."
+    ],
+    "ask": "How did the horse respond to you?"
+  },
+  {
+    "id": "fish",
+    "name": "Fish",
+    "match": [
+      "fish",
+      "fishes",
+      "goldfish",
+      "carp"
+    ],
+    "group": "animal",
+    "readings": [
+      "Fish darting below the surface might resemble ideas you can almost put into words.",
+      "A crowded tank could reflect your wish for more space to move around."
+    ],
+    "ask": "How clearly could you see the fish?"
+  },
+  {
+    "id": "lion",
+    "name": "Lion",
+    "match": [
+      "lion",
+      "lions",
+      "lioness",
+      "lionesses"
+    ],
+    "group": "animal",
+    "readings": [
+      "A loud roar might express the force you wish your own voice carried.",
+      "Even someone you find intimidating may have a softer side you seldom get to see."
+    ],
+    "ask": "What held your attention about the lion?"
+  },
+  {
+    "id": "tiger",
+    "name": "Tiger",
+    "match": [
+      "tiger",
+      "tigers",
+      "tigress",
+      "tiger cub"
+    ],
+    "group": "animal",
+    "readings": [
+      "Stripes disappearing into grass could reflect your interest in moving through a crowd unnoticed.",
+      "A tiger pacing a fence might resemble your frustration with a tight restriction."
+    ],
+    "ask": "What separated you from the tiger?"
+  },
+  {
+    "id": "elephant",
+    "name": "Elephant",
+    "match": [
+      "elephant",
+      "elephants",
+      "elephant calf"
+    ],
+    "group": "animal",
+    "readings": [
+      "A herd surrounding a calf might bring to mind people who looked out for you.",
+      "A huge animal handling something delicate could suggest strength you can use gently."
+    ],
+    "ask": "What did the elephant do with its trunk?"
+  },
+  {
+    "id": "wolf",
+    "name": "Wolf",
+    "match": [
+      "wolf",
+      "wolves",
+      "wolf pack"
+    ],
+    "group": "animal",
+    "readings": [
+      "Perhaps you miss a voice you would know at once, even from far away.",
+      "Running with wolves might reflect the thrill of keeping up with a close group."
+    ],
+    "ask": "How far away did the wolves seem?"
+  },
+  {
+    "id": "bear",
+    "name": "Bear",
+    "match": [
+      "bear",
+      "bears",
+      "grizzly",
+      "polar bear"
+    ],
+    "group": "animal",
+    "readings": [
+      "A bear curled in a den might suggest a season of privacy you would welcome.",
+      "Standing near a bear cub could recall your caution around someone fiercely protective."
+    ],
+    "ask": "How much space did you give the bear?"
+  },
+  {
+    "id": "rabbit",
+    "name": "Rabbit",
+    "match": [
+      "rabbit",
+      "rabbits",
+      "bunny",
+      "bunnies",
+      "hare",
+      "hares"
+    ],
+    "group": "animal",
+    "readings": [
+      "A rabbit pausing midstride might mirror your hesitation before making a quick decision.",
+      "Soft fur against your hands could bring back the tenderness of caring for a pet."
+    ],
+    "ask": "What caught the rabbit's attention?"
+  },
+  {
+    "id": "mouse",
+    "name": "Mouse",
+    "match": [
+      "mouse",
+      "mice",
+      "field mouse"
+    ],
+    "group": "animal",
+    "readings": [
+      "Tiny sounds behind a wall could recall a small distraction you keep noticing.",
+      "Perhaps there is a little opening you overlooked while looking for a larger one."
+    ],
+    "ask": "Where did you first spot the mouse?"
+  },
+  {
+    "id": "rat",
+    "name": "Rat",
+    "match": [
+      "rat",
+      "rats",
+      "sewer rat"
+    ],
+    "group": "animal",
+    "readings": [
+      "A rat near your food might bring up unease about sharing a crowded space.",
+      "You may take particular pleasure in befriending a creature other people shy away from."
+    ],
+    "ask": "What surprised you about your reaction?"
+  },
+  {
+    "id": "spider",
+    "name": "Spider",
+    "match": [
+      "spider",
+      "spiders",
+      "spiderweb",
+      "spiderwebs",
+      "cobweb",
+      "cobwebs"
+    ],
+    "group": "animal",
+    "readings": [
+      "An intricate web could mirror the care you put into work others barely see.",
+      "A spider on your sleeve might recall a small intrusion that felt surprisingly personal."
+    ],
+    "ask": "What did you do about the spider?"
+  },
+  {
+    "id": "bee",
+    "name": "Bee",
+    "match": [
+      "bee",
+      "bees",
+      "honeybee",
+      "honeybees",
+      "beehive",
+      "beehives"
+    ],
+    "group": "animal",
+    "readings": [
+      "Busy bees might recall a kitchen where everyone had a job to do.",
+      "You may recognize the sound of one small task that keeps calling for your attention."
+    ],
+    "ask": "What did you hear before you saw the bees?"
+  },
+  {
+    "id": "butterfly",
+    "name": "Butterfly",
+    "match": [
+      "butterfly",
+      "butterflies",
+      "chrysalis"
+    ],
+    "group": "animal",
+    "readings": [
+      "A butterfly landing nearby might capture the pleasure of being still enough to notice.",
+      "Emerging wings could give shape to a change you have kept mostly private."
+    ],
+    "ask": "What was the butterfly resting on?"
+  },
+  {
+    "id": "ant",
+    "name": "Ant",
+    "match": [
+      "ant",
+      "ants",
+      "anthill",
+      "anthills"
+    ],
+    "group": "animal",
+    "readings": [
+      "A line of ants may recall a big job you and your neighbors tackled together.",
+      "Ants crossing your plate might echo irritation at yet another interruption during a break."
+    ],
+    "ask": "Where did the trail lead you?"
+  },
+  {
+    "id": "frog",
+    "name": "Frog",
+    "match": [
+      "frog",
+      "frogs",
+      "tadpole",
+      "tadpoles",
+      "toad",
+      "toads"
+    ],
+    "group": "animal",
+    "readings": [
+      "A chorus of frogs might bring back evenings in a place you once knew.",
+      "A sudden leap could capture your surprise at how quickly you made a choice."
+    ],
+    "ask": "What changed when the frog appeared?"
+  },
+  {
+    "id": "turtle",
+    "name": "Turtle",
+    "match": [
+      "turtle",
+      "turtles",
+      "tortoise",
+      "tortoises"
+    ],
+    "group": "animal",
+    "readings": [
+      "A turtle drawing inward might reflect your wish for a portable private space.",
+      "Perhaps you are willing to wait as long as someone needs to get across."
+    ],
+    "ask": "How did the turtle's pace feel to you?"
+  },
+  {
+    "id": "whale",
+    "name": "Whale",
+    "match": [
+      "whale",
+      "whales",
+      "humpback whale"
+    ],
+    "group": "animal",
+    "readings": [
+      "A whale surfacing might suggest the brief glimpse you got of a much larger story.",
+      "A call traveling underwater could express your wish to reach someone across a distance."
+    ],
+    "ask": "How much of the whale could you see?"
+  },
+  {
+    "id": "shark",
+    "name": "Shark",
+    "match": [
+      "shark",
+      "sharks",
+      "shark fin"
+    ],
+    "group": "animal",
+    "readings": [
+      "A circling fin could echo the unease of waiting for criticism you expect.",
+      "With thick glass between you, perhaps curiosity had a chance to overtake fear."
+    ],
+    "ask": "What made you feel exposed or protected?"
+  },
+  {
+    "id": "dolphin",
+    "name": "Dolphin",
+    "match": [
+      "dolphin",
+      "dolphins",
+      "porpoise",
+      "porpoises"
+    ],
+    "group": "animal",
+    "readings": [
+      "A playful leap could bring back your delight in showing off for friends.",
+      "Swimming alongside a dolphin might suggest a friendship where you need very few words."
+    ],
+    "ask": "Who set the pace in the water?"
+  },
+  {
+    "id": "crocodile",
+    "name": "Crocodile",
+    "match": [
+      "crocodile",
+      "crocodiles",
+      "alligator",
+      "alligators"
+    ],
+    "group": "animal",
+    "readings": [
+      "Eyes just above water might recall the feeling of being watched from a distance.",
+      "A motionless crocodile could reflect the effort you put into waiting for the right moment."
+    ],
+    "ask": "What gave away the animal's position?"
+  },
+  {
+    "id": "owl",
+    "name": "Owl",
+    "match": [
+      "owl",
+      "owls",
+      "barn owl"
+    ],
+    "group": "animal",
+    "readings": [
+      "An owl awake at night could suggest company during hours you usually spend alone.",
+      "That steady gaze may recall a friend who thinks carefully before answering you."
+    ],
+    "ask": "What could you see from the owl's perch?"
+  },
+  {
+    "id": "crow",
+    "name": "Crow",
+    "match": [
+      "crow",
+      "crows",
+      "raven",
+      "ravens"
+    ],
+    "group": "animal",
+    "readings": [
+      "A noisy flock could echo the many opinions you hear about a personal decision.",
+      "One bird on a wire might recall a familiar sight along your daily route."
+    ],
+    "ask": "How did the sound of the birds strike you?"
+  },
+  {
+    "id": "monkey",
+    "name": "Monkey",
+    "match": [
+      "monkey",
+      "monkeys",
+      "macaque",
+      "macaques"
+    ],
+    "group": "animal",
+    "readings": [
+      "A monkey copying you might draw attention to a habit you rarely notice.",
+      "Swinging between branches could suggest your enjoyment of improvising as you go."
+    ],
+    "ask": "Which of the monkey's gestures looked familiar?"
+  },
+  {
+    "id": "cow",
+    "name": "Cow",
+    "match": [
+      "cow",
+      "cows",
+      "cattle",
+      "bull",
+      "bulls"
+    ],
+    "group": "animal",
+    "readings": [
+      "Grazing cattle could recall a landscape you associate with a slower daily rhythm.",
+      "A bull blocking the road might echo your reluctance to confront someone stubborn."
+    ],
+    "ask": "How did the animals affect your route?"
+  },
+  {
+    "id": "goat",
+    "name": "Goat",
+    "match": [
+      "goat",
+      "goats",
+      "mountain goat"
+    ],
+    "group": "animal",
+    "readings": [
+      "A goat on a ledge might capture your admiration for someone sure of their footing.",
+      "A goat nibbling your clothes could recall a playful nuisance you find hard to resist."
+    ],
+    "ask": "Where was the goat trying to go?"
+  },
+  {
+    "id": "friend",
+    "name": "Friend",
+    "match": [
+      "friend",
+      "friends",
+      "best friend",
+      "old friend",
+      "buddy",
+      "buddies"
+    ],
+    "group": "people",
+    "readings": [
+      "Perhaps you miss the days when one word could set you both laughing.",
+      "A friend acting strangely might give you room to explore a change between you."
+    ],
+    "ask": "What could you say to this friend easily?"
+  },
+  {
+    "id": "sibling",
+    "name": "Sibling",
+    "match": [
+      "sibling",
+      "siblings",
+      "brother",
+      "brothers",
+      "sister",
+      "sisters",
+      "bro",
+      "sis"
+    ],
+    "group": "people",
+    "readings": [
+      "Sharing a room again, you may remember exactly why you wanted a corner of your own.",
+      "A sibling on your side might remind you how good it feels to have backup."
+    ],
+    "ask": "Which of your old roles showed up?"
+  },
+  {
+    "id": "child",
+    "name": "Child",
+    "match": [
+      "child",
+      "children",
+      "kid",
+      "kids",
+      "toddler",
+      "toddlers"
+    ],
+    "group": "people",
+    "readings": [
+      "A child's question could bring you back to something you once wondered about.",
+      "Trying to keep up with children might echo the demands of a lively household."
+    ],
+    "ask": "What seemed most interesting to the child?"
+  },
+  {
+    "id": "partner",
+    "name": "Partner",
+    "match": [
+      "partner",
+      "spouse",
+      "husband",
+      "wife",
+      "girlfriend",
+      "boyfriend",
+      "fiancé",
+      "fiancée"
+    ],
+    "group": "people",
+    "readings": [
+      "An ordinary errand together might reflect how much you value everyday companionship.",
+      "Your partner taking another path could raise questions about plans you have yet to discuss."
+    ],
+    "ask": "What did you seem to agree on without speaking?"
+  },
+  {
+    "id": "teacher",
+    "name": "Teacher",
+    "match": [
+      "teacher",
+      "teachers",
+      "professor",
+      "professors",
+      "tutor",
+      "tutors"
+    ],
+    "group": "people",
+    "readings": [
+      "A patient teacher might recall how you like to be guided through unfamiliar work.",
+      "Being called to the front could echo discomfort with having to perform on demand."
+    ],
+    "ask": "Where did you need a little more explanation?"
+  },
+  {
+    "id": "boss",
+    "name": "Boss",
+    "match": [
+      "boss",
+      "bosses",
+      "manager",
+      "managers",
+      "supervisor",
+      "supervisors"
+    ],
+    "group": "people",
+    "readings": [
+      "A boss at your kitchen table could reflect how much work follows you home.",
+      "Giving your manager directions might let you try out a more confident voice."
+    ],
+    "ask": "Who seemed to be in charge of the conversation?"
+  },
+  {
+    "id": "neighbor",
+    "name": "Neighbor",
+    "match": [
+      "neighbor",
+      "neighbors",
+      "next door neighbor"
+    ],
+    "group": "people",
+    "readings": [
+      "A neighbor at your door might reflect a wish for company close at hand.",
+      "Looking over a fence could bring up questions about how much privacy you have."
+    ],
+    "ask": "What did you know about the person next door?"
+  },
+  {
+    "id": "crowd",
+    "name": "Crowd",
+    "match": [
+      "crowd",
+      "crowds",
+      "mob",
+      "mobs",
+      "throng"
+    ],
+    "group": "people",
+    "readings": [
+      "Disappearing into a crowd might give you relief from being singled out.",
+      "Everyone moving together could recall the excitement you felt at a public celebration."
+    ],
+    "ask": "Whose face did you look for in the crowd?"
+  },
+  {
+    "id": "twin",
+    "name": "Twin",
+    "match": [
+      "twin",
+      "twins",
+      "identical twins"
+    ],
+    "group": "people",
+    "readings": [
+      "Meeting your double could let you imagine a choice you passed up long ago.",
+      "Telling twins apart might reflect how carefully you notice small differences between people."
+    ],
+    "ask": "What distinguished one twin from the other?"
+  },
+  {
+    "id": "guest",
+    "name": "Guest",
+    "match": [
+      "guest",
+      "guests",
+      "visitor",
+      "visitors"
+    ],
+    "group": "people",
+    "readings": [
+      "An unexpected visitor might capture your delight in a break from routine.",
+      "Preparing for guests could reflect the effort you put into making others comfortable."
+    ],
+    "ask": "How ready did you feel for company?"
+  },
+  {
+    "id": "artist",
+    "name": "Artist",
+    "match": [
+      "artist",
+      "artists",
+      "painter",
+      "painters",
+      "sculptor",
+      "sculptors"
+    ],
+    "group": "people",
+    "readings": [
+      "Watching someone sketch might recall your own desire to spend time making things.",
+      "Sitting for a portrait could stir curiosity about which details others see in you."
+    ],
+    "ask": "What did the artist choose to leave out?"
+  },
+  {
+    "id": "doctor",
+    "name": "Doctor",
+    "match": [
+      "doctor",
+      "doctors",
+      "physician",
+      "physicians"
+    ],
+    "group": "people",
+    "readings": [
+      "A doctor listening closely might reflect a wish to have your concerns taken seriously.",
+      "Struggling to follow an explanation could echo your frustration with unfamiliar technical language."
+    ],
+    "ask": "What did you hope to ask the doctor?"
+  },
+  {
+    "id": "coworker",
+    "name": "Coworker",
+    "match": [
+      "coworker",
+      "coworkers",
+      "colleague",
+      "colleagues"
+    ],
+    "group": "people",
+    "readings": [
+      "Seeing a coworker outside work might reflect curiosity about a side you rarely see.",
+      "Perhaps you appreciate a teammate who knows just when to take over."
+    ],
+    "ask": "What was different about working together here?"
+  },
+  {
+    "id": "relative",
+    "name": "Relative",
+    "match": [
+      "relative",
+      "relatives",
+      "cousin",
+      "cousins",
+      "aunt",
+      "aunts",
+      "uncle",
+      "uncles"
+    ],
+    "group": "people",
+    "readings": [
+      "A distant relative might bring back a family story you heard in fragments.",
+      "Being introduced again could reflect how much you have changed since a reunion."
+    ],
+    "ask": "What family connection did you notice most?"
+  },
+  {
+    "id": "kitchen",
+    "name": "Kitchen",
+    "match": [
+      "kitchen",
+      "kitchens",
+      "kitchenette"
+    ],
+    "group": "place",
+    "readings": [
+      "A warm kitchen might carry the memory of being included in grownup conversations.",
+      "Perhaps you would like the people who enjoyed dinner to stay for the dishes."
+    ],
+    "ask": "Who knew where everything was kept?"
+  },
+  {
+    "id": "bathroom",
+    "name": "Bathroom",
+    "match": [
+      "bathroom",
+      "bathrooms",
+      "restroom",
+      "restrooms",
+      "toilet",
+      "toilets"
+    ],
+    "group": "place",
+    "readings": [
+      "A stall without a latch might capture your frustration at being interrupted.",
+      "Finding a clean bathroom could recall a moment of relief on a long trip."
+    ],
+    "ask": "How much privacy could you find?"
+  },
+  {
+    "id": "attic",
+    "name": "Attic",
+    "match": [
+      "attic",
+      "attics",
+      "loft",
+      "lofts"
+    ],
+    "group": "place",
+    "readings": [
+      "Boxes under the roof could hold memories you have had little occasion to revisit.",
+      "A high window might offer a fresh angle on a neighborhood you know well."
+    ],
+    "ask": "What seemed worth bringing downstairs?"
+  },
+  {
+    "id": "basement",
+    "name": "Basement",
+    "match": [
+      "basement",
+      "basements",
+      "cellar",
+      "cellars"
+    ],
+    "group": "place",
+    "readings": [
+      "A dark stairwell might reflect your hesitation about looking into an old question.",
+      "Down in a workshop, you may feel free to make mistakes without an audience."
+    ],
+    "ask": "What drew you below the main floor?"
+  },
+  {
+    "id": "garden",
+    "name": "Garden",
+    "match": [
+      "garden",
+      "gardens",
+      "vegetable garden"
+    ],
+    "group": "place",
+    "readings": [
+      "A well tended garden could reflect your pleasure in the results of regular care.",
+      "Plants growing wild might suggest a wish to leave a few things unplanned."
+    ],
+    "ask": "What had taken root without your help?"
+  },
+  {
+    "id": "market",
+    "name": "Market",
+    "match": [
+      "market",
+      "markets",
+      "marketplace",
+      "bazaar",
+      "bazaars"
+    ],
+    "group": "place",
+    "readings": [
+      "Stalls full of fruit might recall a shopping trip with someone you miss.",
+      "Voices calling from every direction could echo the difficulty of hearing your own preferences."
+    ],
+    "ask": "What made you stop at a particular stall?"
+  },
+  {
+    "id": "airport",
+    "name": "Airport",
+    "match": [
+      "airport",
+      "airports",
+      "departure gate",
+      "baggage claim"
+    ],
+    "group": "place",
+    "readings": [
+      "Standing at arrivals could reflect your anticipation of seeing a familiar face again.",
+      "Changing gates might recall the effort of adapting to instructions that keep shifting."
+    ],
+    "ask": "What information did you need before you could move on?"
+  },
+  {
+    "id": "station",
+    "name": "Station",
+    "match": [
+      "station",
+      "stations",
+      "train station",
+      "railway station",
+      "bus station",
+      "subway station"
+    ],
+    "group": "place",
+    "readings": [
+      "A station platform might bring back the exact spot where you said goodbye.",
+      "Studying a timetable could reflect your preference for knowing the options before you commit."
+    ],
+    "ask": "Which announcement were you listening for?"
+  },
+  {
+    "id": "hotel",
+    "name": "Hotel",
+    "match": [
+      "hotel",
+      "hotels",
+      "motel",
+      "motels",
+      "inn",
+      "inns"
+    ],
+    "group": "place",
+    "readings": [
+      "A freshly made room might suggest relief at letting someone else handle the details.",
+      "In a hallway of identical doors, you may wonder who would notice your absence."
+    ],
+    "ask": "What made the room feel like yours for the night?"
+  },
+  {
+    "id": "hospital",
+    "name": "Hospital",
+    "match": [
+      "hospital",
+      "hospitals",
+      "clinic",
+      "clinics"
+    ],
+    "group": "place",
+    "readings": [
+      "A waiting room could bring back the long hours you spent hoping for news.",
+      "Following signs down corridors might reflect how much guidance you want in unfamiliar surroundings."
+    ],
+    "ask": "Who did you hope to find there?"
+  },
+  {
+    "id": "library",
+    "name": "Library",
+    "match": [
+      "library",
+      "libraries",
+      "reading room"
+    ],
+    "group": "place",
+    "readings": [
+      "Shelf after shelf might reflect the pleasure of following your curiosity wherever it leads.",
+      "A hushed room could recall a place where you felt obliged to keep quiet."
+    ],
+    "ask": "What were you hoping to read about?"
+  },
+  {
+    "id": "tunnel",
+    "name": "Tunnel",
+    "match": [
+      "tunnel",
+      "tunnels",
+      "underpass",
+      "underpasses"
+    ],
+    "group": "place",
+    "readings": [
+      "A narrow passage could capture the sense that you have few choices right now.",
+      "Echoing footsteps might remind you how closely someone has followed your example."
+    ],
+    "ask": "What could you make out ahead of you?"
+  },
+  {
+    "id": "beach",
+    "name": "Beach",
+    "match": [
+      "beach",
+      "beaches",
+      "shore",
+      "seashore",
+      "coast"
+    ],
+    "group": "place",
+    "readings": [
+      "Perhaps you love those few minutes when the whole beach feels like yours.",
+      "A sandcastle washing away could echo your willingness to enjoy work that lasts briefly."
+    ],
+    "ask": "What did you find along the water's edge?"
+  },
+  {
+    "id": "cemetery",
+    "name": "Cemetery",
+    "match": [
+      "cemetery",
+      "cemeteries",
+      "graveyard",
+      "graveyards",
+      "grave",
+      "graves"
+    ],
+    "group": "place",
+    "readings": [
+      "Reading familiar names might offer you a moment to recall a particular person's life.",
+      "Walking among old stones could stir your curiosity about the history of a town."
+    ],
+    "ask": "What name or detail stayed with you?"
+  },
+  {
+    "id": "elevator",
+    "name": "Elevator",
+    "match": [
+      "elevator",
+      "elevators",
+      "service elevator"
+    ],
+    "group": "place",
+    "readings": [
+      "Buttons that ignore you could echo frustration with decisions made on your behalf.",
+      "A short ride with strangers might recall the awkward intimacy of a shared silence."
+    ],
+    "ask": "Which floor did you hope to reach?"
+  },
+  {
+    "id": "book",
+    "name": "Book",
+    "match": [
+      "book",
+      "books",
+      "novel",
+      "novels",
+      "textbook",
+      "textbooks"
+    ],
+    "group": "object",
+    "readings": [
+      "Missing pages may remind you of a story someone always cuts short at the interesting part.",
+      "A familiar cover could bring back the place where you first read that book."
+    ],
+    "ask": "What could you read on the page?"
+  },
+  {
+    "id": "letter",
+    "name": "Letter",
+    "match": [
+      "letter",
+      "letters",
+      "envelope",
+      "envelopes",
+      "postcard",
+      "postcards"
+    ],
+    "group": "object",
+    "readings": [
+      "Recognizing handwriting might give you a vivid moment of closeness with someone absent.",
+      "An unopened envelope could reflect mixed feelings about getting an answer at last."
+    ],
+    "ask": "What did you expect the letter to say?"
+  },
+  {
+    "id": "clock",
+    "name": "Clock",
+    "match": [
+      "clock",
+      "clocks",
+      "alarm clock",
+      "wristwatch",
+      "wristwatches"
+    ],
+    "group": "object",
+    "readings": [
+      "Hands spinning quickly could mirror your surprise at how much time has passed.",
+      "A stopped clock might express your wish to stay in a particular moment."
+    ],
+    "ask": "What did the time mean to you there?"
+  },
+  {
+    "id": "shoes",
+    "name": "Shoes",
+    "match": [
+      "shoe",
+      "shoes",
+      "boot",
+      "boots",
+      "sneakers",
+      "sandals"
+    ],
+    "group": "object",
+    "readings": [
+      "Shoes that pinch might suggest the discomfort of a role someone chose for you.",
+      "Finding a familiar pair could bring back the routes you used to walk often."
+    ],
+    "ask": "Where could you comfortably go in those shoes?"
+  },
+  {
+    "id": "bag",
+    "name": "Bag",
+    "match": [
+      "bag",
+      "bags",
+      "backpack",
+      "backpacks",
+      "purse",
+      "purses",
+      "suitcase",
+      "suitcases"
+    ],
+    "group": "object",
+    "readings": [
+      "A heavy bag could give you a way to picture all your current obligations.",
+      "Packing lightly might capture your pleasure in knowing how little you need for a trip."
+    ],
+    "ask": "What did you check for inside the bag?"
+  },
+  {
+    "id": "ring",
+    "name": "Ring",
+    "match": [
+      "ring",
+      "rings",
+      "wedding ring",
+      "engagement ring"
+    ],
+    "group": "object",
+    "readings": [
+      "An inherited ring might bring a family promise or expectation to your attention.",
+      "A ring slipping off could reflect a change in how well a commitment fits you."
+    ],
+    "ask": "Whose hand did you associate with the ring?"
+  },
+  {
+    "id": "window",
+    "name": "Window",
+    "match": [
+      "window",
+      "windows",
+      "windowsill",
+      "windowpane"
+    ],
+    "group": "object",
+    "readings": [
+      "An open window could suggest a welcome connection to life beyond your room.",
+      "Drawing curtains might express your desire to choose who can see inside."
+    ],
+    "ask": "Which way were you looking through the glass?"
+  },
+  {
+    "id": "bed",
+    "name": "Bed",
+    "match": [
+      "bed",
+      "beds",
+      "mattress",
+      "mattresses",
+      "bunk bed"
+    ],
+    "group": "object",
+    "readings": [
+      "You may know that first night home when even the creak of the bed sounds welcome.",
+      "An empty pillow could draw your attention to someone's absence from an everyday routine."
+    ],
+    "ask": "What was unusual about where you lay down?"
+  },
+  {
+    "id": "bicycle",
+    "name": "Bicycle",
+    "match": [
+      "bicycle",
+      "bicycles",
+      "bike",
+      "bikes"
+    ],
+    "group": "object",
+    "readings": [
+      "Riding without help could recall your first taste of going somewhere independently.",
+      "Wobbly wheels might capture the effort of balancing two things you care about."
+    ],
+    "ask": "What part of the ride took the most effort?"
+  },
+  {
+    "id": "bus",
+    "name": "Bus",
+    "match": [
+      "bus",
+      "buses",
+      "school bus",
+      "city bus"
+    ],
+    "group": "object",
+    "readings": [
+      "A regular bus could bring back faces you used to see without knowing their names.",
+      "Passing your stop might echo hesitation about speaking up in a group."
+    ],
+    "ask": "Who did you choose to sit near?"
+  },
+  {
+    "id": "airplane",
+    "name": "Airplane",
+    "match": [
+      "airplane",
+      "airplanes",
+      "plane",
+      "planes",
+      "aircraft",
+      "jet",
+      "jets"
+    ],
+    "group": "object",
+    "readings": [
+      "Watching rooftops shrink might offer you a wider view of a local concern.",
+      "Sitting through takeoff could reflect the trust you place in people you never meet."
+    ],
+    "ask": "What did you most want to see from above?"
+  },
+  {
+    "id": "camera",
+    "name": "Camera",
+    "match": [
+      "camera",
+      "cameras",
+      "video camera"
+    ],
+    "group": "object",
+    "readings": [
+      "Focusing a lens might reflect your effort to preserve one detail of a changing scene.",
+      "Perhaps you would prefer a say in how someone else tells your story."
+    ],
+    "ask": "What belonged inside the frame?"
+  },
+  {
+    "id": "gift",
+    "name": "Gift",
+    "match": [
+      "gift",
+      "gifts",
+      "birthday present",
+      "wrapped present"
+    ],
+    "group": "object",
+    "readings": [
+      "A carefully chosen gift might recall how good it feels when someone knows your taste.",
+      "An extravagant package could bring up uncertainty about what you owe in return."
+    ],
+    "ask": "What did the wrapping lead you to expect?"
+  },
+  {
+    "id": "candle",
+    "name": "Candle",
+    "match": [
+      "candle",
+      "candles",
+      "candlelight"
+    ],
+    "group": "object",
+    "readings": [
+      "Shielding a flame could reflect the care you give a fragile new idea.",
+      "Lighting a candle might bring to mind someone you want to honor quietly."
+    ],
+    "ask": "What was close enough for you to see?"
+  },
+  {
+    "id": "mask",
+    "name": "Mask",
+    "match": [
+      "mask",
+      "masks",
+      "masked",
+      "disguise",
+      "disguises"
+    ],
+    "group": "object",
+    "readings": [
+      "Behind a mask, you may feel bold enough to approach someone you admire.",
+      "A covered face could echo your uncertainty about what someone else is feeling."
+    ],
+    "ask": "What could you tell about the person behind the mask?"
+  },
+  {
+    "id": "running",
+    "name": "Running",
+    "match": [
+      "run",
+      "runs",
+      "ran",
+      "running",
+      "sprint",
+      "sprinted",
+      "sprinting"
+    ],
+    "group": "action",
+    "readings": [
+      "Running easily could recall the pleasure of moving at exactly your own speed.",
+      "Heavy legs might capture how hard you have been working just to keep up."
+    ],
+    "ask": "What set your pace?"
+  },
+  {
+    "id": "swimming",
+    "name": "Swimming",
+    "match": [
+      "swim",
+      "swims",
+      "swam",
+      "swum",
+      "swimming"
+    ],
+    "group": "action",
+    "readings": [
+      "Steady strokes could mirror the satisfaction you find in a familiar rhythm.",
+      "Swimming against a current might resemble the effort of holding an unpopular opinion."
+    ],
+    "ask": "What direction felt easiest to you?"
+  },
+  {
+    "id": "drowning",
+    "name": "Drowning",
+    "match": [
+      "drown",
+      "drowns",
+      "drowned",
+      "drowning"
+    ],
+    "group": "action",
+    "readings": [
+      "Struggling to surface might echo a wish for space between one demand and the next.",
+      "Reaching for a hand could give shape to the help you want to ask for."
+    ],
+    "ask": "What would you have asked someone nearby to do?"
+  },
+  {
+    "id": "climbing",
+    "name": "Climbing",
+    "match": [
+      "climb",
+      "climbs",
+      "climbed",
+      "climbing"
+    ],
+    "group": "action",
+    "readings": [
+      "Choosing a foothold might reflect how carefully you plan each move in unfamiliar territory.",
+      "Climbing for a better view could suggest curiosity about what lies beyond your usual surroundings."
+    ],
+    "ask": "What made the climb worth attempting?"
+  },
+  {
+    "id": "hiding",
+    "name": "Hiding",
+    "match": [
+      "hide",
+      "hides",
+      "hid",
+      "hiding",
+      "hid myself"
+    ],
+    "group": "action",
+    "readings": [
+      "Out of sight, you may finally have a minute when nobody needs an answer.",
+      "Hoping to be found could recall the playful suspense of a childhood game."
+    ],
+    "ask": "Who knew where to look for you?"
+  },
+  {
+    "id": "dancing",
+    "name": "Dancing",
+    "match": [
+      "dance",
+      "dances",
+      "danced",
+      "dancing"
+    ],
+    "group": "action",
+    "readings": [
+      "Perhaps you found a way to show a joy you usually keep private.",
+      "Missing a step could echo the awkwardness of learning the customs of a new group."
+    ],
+    "ask": "Whose rhythm were you following?"
+  },
+  {
+    "id": "singing",
+    "name": "Singing",
+    "match": [
+      "sing",
+      "sings",
+      "sang",
+      "sung",
+      "singing"
+    ],
+    "group": "action",
+    "readings": [
+      "Singing alone could let you give voice to something difficult to say plainly.",
+      "Finding a harmony might remind you of a time your contribution fit alongside someone else's."
+    ],
+    "ask": "What part of the song came easily?"
+  },
+  {
+    "id": "crying",
+    "name": "Crying",
+    "match": [
+      "cry",
+      "cries",
+      "cried",
+      "crying",
+      "weep",
+      "wept",
+      "weeping",
+      "sobbing"
+    ],
+    "group": "action",
+    "readings": [
+      "Tears in private might make room for a feeling you set aside in public.",
+      "Crying together could recall the comfort of having someone understand without an explanation."
+    ],
+    "ask": "What happened just before the tears came?"
+  },
+  {
+    "id": "laughing",
+    "name": "Laughing",
+    "match": [
+      "laugh",
+      "laughs",
+      "laughed",
+      "laughing",
+      "laughter",
+      "giggled",
+      "giggling"
+    ],
+    "group": "action",
+    "readings": [
+      "Shared laughter might bring you close again to someone who understood your humor.",
+      "Laughing at an awkward time could echo your uncertainty about how to respond."
+    ],
+    "ask": "How did everyone else react to the laughter?"
+  },
+  {
+    "id": "searching",
+    "name": "Searching",
+    "match": [
+      "search",
+      "searches",
+      "searched",
+      "searching",
+      "looking for",
+      "looked for",
+      "seeking"
+    ],
+    "group": "action",
+    "readings": [
+      "Checking the same spot twice might reflect your wish for certainty before leaving.",
+      "A long search could point to how much you enjoy following a trail of clues."
+    ],
+    "ask": "How would you have recognized what you were seeking?"
+  },
+  {
+    "id": "cooking",
+    "name": "Cooking",
+    "match": [
+      "cook",
+      "cooks",
+      "cooked",
+      "cooking",
+      "bake",
+      "baked",
+      "baking"
+    ],
+    "group": "action",
+    "readings": [
+      "Measuring a pinch of salt may bring back the hands that taught you how.",
+      "Improvising with leftovers could reflect pride in making good use of what you have."
+    ],
+    "ask": "Who did you hope would taste the result?"
+  },
+  {
+    "id": "driving",
+    "name": "Driving",
+    "match": [
+      "drive",
+      "drives",
+      "drove",
+      "driven",
+      "driving"
+    ],
+    "group": "action",
+    "readings": [
+      "Taking the wheel could reflect your readiness to choose a direction for a group.",
+      "Driving on unfamiliar streets might recall how alert you feel in a new role."
+    ],
+    "ask": "How far ahead could you see from the driver's seat?"
+  },
+  {
+    "id": "writing",
+    "name": "Writing",
+    "match": [
+      "write",
+      "writes",
+      "wrote",
+      "written",
+      "writing"
+    ],
+    "group": "action",
+    "readings": [
+      "Writing by hand might recall the pleasure of choosing your words slowly.",
+      "Perhaps you know the frustration of seeing your part in a story erased."
+    ],
+    "ask": "Who was supposed to read what you wrote?"
+  },
+  {
+    "id": "hugging",
+    "name": "Hugging",
+    "match": [
+      "hug",
+      "hugs",
+      "hugged",
+      "hugging",
+      "embrace",
+      "embraced",
+      "embracing"
+    ],
+    "group": "action",
+    "readings": [
+      "A long embrace could hold the welcome you hoped for after time apart.",
+      "Pulling away might reflect a need to choose how much closeness feels comfortable."
+    ],
+    "ask": "Who reached out first?"
+  },
+  {
+    "id": "jumping",
+    "name": "Jumping",
+    "match": [
+      "jump",
+      "jumps",
+      "jumped",
+      "jumping",
+      "leap",
+      "leaped",
+      "leapt",
+      "leaping"
+    ],
+    "group": "action",
+    "readings": [
+      "Clearing a gap could recall a moment when you surprised yourself with your ability.",
+      "Jumping in place might express excitement you have been trying to contain."
+    ],
+    "ask": "What did you hope to land on?"
+  },
+  {
+    "id": "hair",
+    "name": "Hair",
+    "match": [
+      "hair",
+      "hairs",
+      "haircut",
+      "braid",
+      "braids"
+    ],
+    "group": "body",
+    "readings": [
+      "A dramatic haircut might let you explore how you would like others to see you.",
+      "Someone brushing your hair could bring back a quiet routine of being cared for."
+    ],
+    "ask": "Who decided how your hair should look?"
+  },
+  {
+    "id": "hands",
+    "name": "Hands",
+    "match": [
+      "hand",
+      "hands",
+      "finger",
+      "fingers",
+      "thumb",
+      "thumbs"
+    ],
+    "group": "body",
+    "readings": [
+      "Busy hands might recall a craft you learned by watching someone work.",
+      "This time you may be ready to receive the help you usually give."
+    ],
+    "ask": "What were your hands reaching for?"
+  },
+  {
+    "id": "feet",
+    "name": "Feet",
+    "match": [
+      "foot",
+      "feet",
+      "toes",
+      "toe",
+      "barefoot"
+    ],
+    "group": "body",
+    "readings": [
+      "Bare feet might call up the texture of a floor you knew as a child.",
+      "Feet stuck in place could echo your hesitation about leaving a familiar situation."
+    ],
+    "ask": "What was under your feet?"
+  },
+  {
+    "id": "eyes",
+    "name": "Eyes",
+    "match": [
+      "eye",
+      "eyes",
+      "eyelid",
+      "eyelids"
+    ],
+    "group": "body",
+    "readings": [
+      "Meeting someone's eyes could suggest a wish for a more direct exchange.",
+      "Eyes that keep closing might reflect your reluctance to watch a scene unfold."
+    ],
+    "ask": "Where did your gaze come to rest?"
+  },
+  {
+    "id": "mouth",
+    "name": "Mouth",
+    "match": [
+      "mouth",
+      "mouths",
+      "lip",
+      "lips",
+      "tongue"
+    ],
+    "group": "body",
+    "readings": [
+      "A mouth full of words might echo your eagerness to join a conversation.",
+      "An unexpected taste may carry you back to a table from your past."
+    ],
+    "ask": "What sensation did you notice around your mouth?"
+  },
+  {
+    "id": "face",
+    "name": "Face",
+    "match": [
+      "face",
+      "faces",
+      "cheek",
+      "cheeks"
+    ],
+    "group": "body",
+    "readings": [
+      "A face changing shape might reflect your shifting impression of someone you recently met.",
+      "Recognizing a smile could give you a brief sense of home in unfamiliar surroundings."
+    ],
+    "ask": "Which feature made the face memorable?"
+  },
+  {
+    "id": "skin",
+    "name": "Skin",
+    "match": [
+      "skin",
+      "freckles",
+      "freckle",
+      "birthmark",
+      "birthmarks"
+    ],
+    "group": "body",
+    "readings": [
+      "An unfamiliar mark could capture your curiosity about a change only you have noticed.",
+      "Warmth on your skin might carry the memory of a particular season outdoors."
+    ],
+    "ask": "What did you feel against your skin?"
+  },
+  {
+    "id": "voice",
+    "name": "Voice",
+    "match": [
+      "voice",
+      "voices",
+      "whisper",
+      "whispers",
+      "whispered",
+      "whispering"
+    ],
+    "group": "body",
+    "readings": [
+      "Perhaps you recognize someone whose company you usually enjoy over the phone.",
+      "Hearing yourself sound different could suggest a new way you want to speak up."
+    ],
+    "ask": "What did the tone convey beyond the words?"
+  },
+  {
+    "id": "ears",
+    "name": "Ears",
+    "match": [
+      "ear",
+      "ears",
+      "earlobe",
+      "earlobes"
+    ],
+    "group": "body",
+    "readings": [
+      "Covering your ears might express a wish for a break from competing opinions.",
+      "Leaning closer could reflect how much you want to catch a quiet remark."
+    ],
+    "ask": "Which sound were you trying to hear or block out?"
+  },
+  {
+    "id": "arms",
+    "name": "Arms",
+    "match": [
+      "arm",
+      "arms",
+      "elbow",
+      "elbows"
+    ],
+    "group": "body",
+    "readings": [
+      "Arms full of packages could echo the number of errands you handle for others.",
+      "Stretching wide might capture your delight in having a whole space to yourself."
+    ],
+    "ask": "How freely could you move your arms?"
+  },
+  {
+    "id": "legs",
+    "name": "Legs",
+    "match": [
+      "leg",
+      "legs",
+      "knee",
+      "knees"
+    ],
+    "group": "body",
+    "readings": [
+      "Long strides could suggest the confidence you feel on a route you know.",
+      "Knees that buckle might reflect the strain of trying to look steady for others."
+    ],
+    "ask": "What were you asking your legs to do?"
+  },
+  {
+    "id": "back",
+    "name": "Back",
+    "match": [
+      "my back",
+      "your back",
+      "spine",
+      "backbone",
+      "lower back"
+    ],
+    "group": "body",
+    "readings": [
+      "A hand on your back might recall the quiet encouragement of a friend.",
+      "Turning your back could express a decision to leave an argument unfinished."
+    ],
+    "ask": "What was happening just behind you?"
+  },
+  {
+    "id": "birth",
+    "name": "Birth",
+    "match": [
+      "birth",
+      "births",
+      "gave birth",
+      "giving birth",
+      "childbirth",
+      "born"
+    ],
+    "group": "event",
+    "readings": [
+      "Witnessing a birth could recall your awe at a new arrival in the family.",
+      "Giving birth might offer an image for bringing a long private project into view."
+    ],
+    "ask": "Who was there to welcome the arrival?"
+  },
+  {
+    "id": "funeral",
+    "name": "Funeral",
+    "match": [
+      "funeral",
+      "funerals",
+      "memorial service",
+      "burial"
+    ],
+    "group": "event",
+    "readings": [
+      "A funeral gathering might bring back the support you received during a loss.",
+      "Preparing a tribute could give you room to say what you valued about someone."
+    ],
+    "ask": "What did people choose to share?"
+  },
+  {
+    "id": "birthday",
+    "name": "Birthday",
+    "match": [
+      "birthday",
+      "birthdays",
+      "birthday party",
+      "birthday cake"
+    ],
+    "group": "event",
+    "readings": [
+      "Perhaps you like being remembered more than you like having all eyes on you.",
+      "Counting candles might prompt you to compare this year with one you remember clearly."
+    ],
+    "ask": "How old did the person celebrating seem to you?"
+  },
+  {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "match": [
+      "earthquake",
+      "earthquakes",
+      "quake",
+      "tremor",
+      "ground shook"
+    ],
+    "group": "event",
+    "readings": [
+      "Shaking ground might echo a sudden change in something you took for granted.",
+      "Checking on neighbors could reflect how you like to be useful in uncertain moments."
+    ],
+    "ask": "What seemed steady enough to hold on to?"
+  },
+  {
+    "id": "storm",
+    "name": "Storm",
+    "match": [
+      "storm",
+      "storms",
+      "stormy",
+      "thunderstorm",
+      "thunderstorms",
+      "thunder"
+    ],
+    "group": "event",
+    "readings": [
+      "Thunder approaching could resemble the tension you feel before a difficult discussion.",
+      "Sheltering together might recall an unexpected chance to get to know someone."
+    ],
+    "ask": "Where did you wait out the weather?"
+  },
+  {
+    "id": "tornado",
+    "name": "Tornado",
+    "match": [
+      "tornado",
+      "tornadoes",
+      "twister",
+      "twisters"
+    ],
+    "group": "event",
+    "readings": [
+      "A shifting funnel could mirror your difficulty guessing which plan might change next.",
+      "From a distance, you may feel free to watch a commotion without getting involved."
+    ],
+    "ask": "What did you reach for as the tornado approached?"
+  },
+  {
+    "id": "crash",
+    "name": "Crash",
+    "match": [
+      "crash",
+      "crashes",
+      "crashed",
+      "crashing",
+      "collision",
+      "collided",
+      "car accident"
+    ],
+    "group": "event",
+    "readings": [
+      "A sudden collision could recall two commitments you could no longer keep apart.",
+      "The silence afterward might capture a pause when you had to rethink your plans."
+    ],
+    "ask": "What became most important to you just afterward?"
+  },
+  {
+    "id": "theft",
+    "name": "Theft",
+    "match": [
+      "theft",
+      "steal",
+      "steals",
+      "stealing",
+      "stole",
+      "stolen",
+      "robbed",
+      "robbery"
+    ],
+    "group": "event",
+    "readings": [
+      "Something taken from you might echo a feeling that someone overstepped a boundary.",
+      "Taking something secretly could raise questions about a wish you hesitate to admit."
+    ],
+    "ask": "What made the missing thing valuable to you?"
+  },
+  {
+    "id": "reunion",
+    "name": "Reunion",
+    "match": [
+      "reunion",
+      "reunions",
+      "reunited",
+      "reuniting"
+    ],
+    "group": "event",
+    "readings": [
+      "Seeing old classmates might invite you to notice which ambitions still feel like yours.",
+      "You may hope to slip back into conversation as if you had only stepped outside."
+    ],
+    "ask": "Who seemed to have changed the most?"
+  },
+  {
+    "id": "graduation",
+    "name": "Graduation",
+    "match": [
+      "graduation",
+      "graduations",
+      "graduate",
+      "graduated",
+      "graduating"
+    ],
+    "group": "event",
+    "readings": [
+      "Crossing a stage might capture your wish to have quiet years of effort recognized.",
+      "Taking off a gown could echo uncertainty about who you are after a milestone."
+    ],
+    "ask": "Whose presence in the audience mattered to you?"
+  },
+  {
+    "id": "parade",
+    "name": "Parade",
+    "match": [
+      "parade",
+      "parades",
+      "procession",
+      "processions"
+    ],
+    "group": "event",
+    "readings": [
+      "Marching in step could reflect pride in belonging to a group you chose.",
+      "Watching from a window might suggest a wish to enjoy the festivities on your terms."
+    ],
+    "ask": "What made you want to join in or stay back?"
+  },
+  {
+    "id": "blackout",
+    "name": "Power outage",
+    "match": [
+      "power outage",
+      "power cut",
+      "blackout",
+      "lights went out",
+      "power went out"
+    ],
+    "group": "event",
+    "readings": [
+      "Sudden darkness might capture how it felt when a familiar source of guidance disappeared.",
+      "A quiet house without electricity could bring back an evening of stories by candlelight."
+    ],
+    "ask": "What sound stood out after the lights went out?"
+  }
+]

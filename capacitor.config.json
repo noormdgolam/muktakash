@@ -1,0 +1,8 @@
+{
+  "appId": "io.github.noormdgolam.muktakash",
+  "appName": "Muktakash",
+  "webDir": "dist",
+  "server": { "errorPath": "old.html" },
+  "backgroundColor": "#eaf2f2",
+  "android": { "allowMixedContent": false, "captureInput": false, "minWebViewVersion": 90 }
+}

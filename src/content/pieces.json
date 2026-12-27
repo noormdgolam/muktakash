@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Fog along the levee",
+    "tone": 174,
+    "text": "A low note holds steady under a soft rush of air. You can hear faint chords coming closer and slipping away."
+  },
+  {
+    "id": 2,
+    "name": "Rain across the courtyard",
+    "tone": 285,
+    "text": "Listen for little taps at uneven intervals. Their echoes run together over a warm hum, like rain hitting tiles and then spilling over."
+  },
+  {
+    "id": 3,
+    "name": "Clouds between rooftops",
+    "tone": 396,
+    "text": "Two broad swells overlap for a moment. In the space between them you might pick out a thinner, brighter thread of sound."
+  },
+  {
+    "id": 4,
+    "name": "Wind in the laundry",
+    "tone": 417,
+    "text": "Short fluttering sounds tug against a long chord. Follow the higher notes as they bunch up and spread out again."
+  },
+  {
+    "id": 5,
+    "name": "Sun on wet pavement",
+    "tone": 528,
+    "text": "Bright notes flash above a grainy wash of sound. Each one leaves a faint ringing trail you can follow into the next."
+  },
+  {
+    "id": 6,
+    "name": "A break in the drizzle",
+    "tone": 639,
+    "text": "The soft hiss grows patchy and a clear tone peeks through. See how far you can trace it under the returning patter."
+  },
+  {
+    "id": 7,
+    "name": "First star over the ferry",
+    "tone": 741,
+    "text": "A high, narrow sound hangs over slowly rocking chords. Listen down low for a deeper note that comes and goes beneath them."
+  },
+  {
+    "id": 8,
+    "name": "Heat shimmer at noon",
+    "tone": 852,
+    "text": "Closely spaced pitches make a gentle ripple. You might hear it as a flicker at the edge of one long, bright note."
+  },
+  {
+    "id": 9,
+    "name": "Moon in a frost ring",
+    "tone": 963,
+    "text": "A fine whistle sits inside a wide halo of echoes. Between the soft chimes you can hear a quieter chord slowly turning."
+  }
+]

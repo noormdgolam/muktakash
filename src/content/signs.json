@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Aries",
+    "element": "Fire",
+    "mode": "Cardinal",
+    "ruler": "Mars",
+    "sun": "In astrology tradition, Aries Sun suggests direct energy, fresh starts, and learning through action rather than waiting on the sidelines. You likely feel most alive when something clear needs doing right now. Giving your bold first step a steady follow-through lets natural courage build things that actually last.",
+    "moon": "With an Aries Moon, your feelings often arrive fast, clear, and eager for movement rather than long speeches. You may process stress best through brisk physical activity or plain conversation. Letting quick frustration cool for five quiet minutes helps you respond with honesty rather than sharpness.",
+    "rising": "Aries Rising describes a first impression that feels alert, candid, and ready to meet the room head-on. People often notice your brisk pace and willingness to break the ice before anyone else speaks. Balancing quick initiative with unhurried listening helps new introductions settle comfortably over time.",
+    "keywords": ["initiative", "candor", "courage"]
+  },
+  {
+    "name": "Taurus",
+    "element": "Earth",
+    "mode": "Fixed",
+    "ruler": "Venus",
+    "sun": "In traditional astrology, Taurus Sun points to steady patience, practical craft, and deep appreciation for what you can touch, taste, and rely on. You build trust slowly through consistent presence rather than big promises. Giving yourself unhurried routines keeps your natural persistence warm instead of stubborn.",
+    "moon": "Taurus Moon tends to seek emotional steadiness in simple physical comfort, good food, familiar music, and quiet corners. Sudden chaos can unsettle your sense of safety until you get your bearings. Remembering that change does not erase your roots helps you stay flexible when plans shift.",
+    "rising": "People meeting Taurus Rising often sense calm composure, unhurried speech, and grounded attention in the room. You tend to size up a situation carefully before committing your time or personal trust. Leaving a small door open for pleasant surprises keeps steady habits from feeling rigid.",
+    "keywords": ["steadiness", "patience", "comfort"]
+  },
+  {
+    "name": "Gemini",
+    "element": "Air",
+    "mode": "Mutable",
+    "ruler": "Mercury",
+    "sun": "Astrology tradition links Gemini Sun with lively curiosity, quick pattern-spotting, and learning by comparing ideas out loud. You likely thrive when days offer fresh reading, varied company, and room to ask questions. Choosing one thread to finish each afternoon helps bright variety turn into solid results.",
+    "moon": "A Gemini Moon often sorts feelings by naming them, writing notes, or talking them over with a trusted friend. When your mood feels scattered, restless curiosity can mask plain tiredness. Giving your busy mind an hour away from chatter and screens helps your real mood surface.",
+    "rising": "Gemini Rising comes across as nimble, observant, and quick with an approachable question or dry remark. Others frequently see your attention darting toward interesting details before the main talk even begins. Slowing down to stay patiently with one conversation at a time deepens everyday connections.",
+    "keywords": ["curiosity", "wit", "adaptability"]
+  },
+  {
+    "name": "Cancer",
+    "element": "Water",
+    "mode": "Cardinal",
+    "ruler": "Moon",
+    "sun": "In astrology tradition, Cancer Sun highlights quiet loyalty, protective care, and keen memory for how people and places feel. You often notice subtle shifts in a room before anyone speaks a word. Remembering to offer yourself the same warm shelter you give others keeps your care sustainable.",
+    "moon": "With a Cancer Moon, feelings run deep and closely tied to home, trusted circles, and familiar rituals. You may remember small kindnesses and old slights alike for a long time. Letting yourself express needs plainly, rather than hoping others guess, brings welcome ease to close bonds.",
+    "rising": "Cancer Rising tends to greet the world cautiously at first, reading the emotional weather before stepping into the center. People often experience your manner as gentle, attentive, and unexpectedly protective once mutual trust forms. Keeping clear edges around your time prevents absorbing everyone else's worries.",
+    "keywords": ["care", "memory", "shelter"]
+  },
+  {
+    "name": "Leo",
+    "element": "Fire",
+    "mode": "Fixed",
+    "ruler": "Sun",
+    "sun": "Traditional astrology associates Leo Sun with warm generosity, creative pride, and wanting to show up whole-heartedly in whatever you love. You shine naturally when encouraging people around you to bring their best forward too. Staying grounded in plain sincerity keeps healthy confidence joyful rather than performative.",
+    "moon": "A Leo Moon feels most nourished by heartfelt appreciation, loyal affection, and room for playful expression. Quiet slights or cool indifference can bruise your feelings more deeply than you let on. Remembering your own steady worth makes praise pleasant rather than something you have to chase.",
+    "rising": "Leo Rising often enters with natural warmth, clear posture, and an open smile that draws eyes easily. Even when you feel shy inside, others frequently expect steady poise and leadership from you. Allowing yourself ordinary off-days without putting on a show keeps your warmth genuine.",
+    "keywords": ["warmth", "generosity", "vitality"]
+  },
+  {
+    "name": "Virgo",
+    "element": "Earth",
+    "mode": "Mutable",
+    "ruler": "Mercury",
+    "sun": "In astrology tradition, Virgo Sun reflects careful attention, helpful skill, and satisfaction found in making messy systems work cleanly. You spot small flaws right away because you care how things hold up in daily use. Balancing sharp discernment with patience toward imperfection keeps useful care kindly.",
+    "moon": "With a Virgo Moon, emotional calm often arrives through tidy corners, practical errands, and doing something concrete for someone you love. Overthinking minor mistakes can turn into harsh self-criticism when you feel stretched thin. Treating yourself like an ordinary human being brings gentler daily peace.",
+    "rising": "Virgo Rising greets new spaces with quiet observation, noticing practical details other people walk right past. Friends often experience you as thoughtful, modest, and reliably prepared whenever a plan hits a snag. Letting yourself relax comfortably before every loose end is tied makes company lighter.",
+    "keywords": ["craft", "clarity", "service"]
+  },
+  {
+    "name": "Libra",
+    "element": "Air",
+    "mode": "Cardinal",
+    "ruler": "Venus",
+    "sun": "Astrology tradition pairs Libra Sun with a keen eye for balance, courteous speech, and fairness in shared spaces. You often naturally see two valid sides of a dispute, which makes you thoughtful company. Naming your own plain preference early keeps politeness from slipping into quiet resentment.",
+    "moon": "A Libra Moon feels unsettled by harsh tension and reaches quickly for harmony, beauty, and fair conversation. Smoothing things over too fast can sometimes leave real disagreements unresolved quietly underneath. Allowing awkward honesty to sit calmly on the table briefly leads to sturdier peace afterward.",
+    "rising": "Libra Rising presents with easy grace, attentive listening, and an instinct for making people around the table feel included. Others frequently look to you to set a civil tone in mixed company. Saying a clear yes or no directly keeps expectations honest on every side.",
+    "keywords": ["balance", "courtesy", "fairness"]
+  },
+  {
+    "name": "Scorpio",
+    "element": "Water",
+    "mode": "Fixed",
+    "ruler": "Mars",
+    "sun": "In traditional astrology, Scorpio Sun speaks to quiet intensity, sharp honesty, and willingness to look beneath polite surfaces. You rarely care for shallow small talk when real loyalty or genuine change is on the table. Letting small things stay light occasionally gives your deep focus room to breathe.",
+    "moon": "With a Scorpio Moon, emotions run steady, private, and slow to forget once trust is given or broken. You sense unspoken tension immediately and prefer plain truth over reassuring fluff. Sharing small pieces of what you carry with one trusted person eases lonely daily vigilance.",
+    "rising": "Scorpio Rising tends to meet new rooms with calm, watchful eyes and careful reserve before opening up. People often sense quiet composure and inner strength behind very few spoken words. Offering small hints of ordinary everyday warmth lets people know the door is not locked.",
+    "keywords": ["depth", "loyalty", "candor"]
+  },
+  {
+    "name": "Sagittarius",
+    "element": "Fire",
+    "mode": "Mutable",
+    "ruler": "Jupiter",
+    "sun": "Astrology tradition connects Sagittarius Sun with wide curiosity, candid humor, and looking for honest meaning beyond familiar borders. You feel energized when learning, traveling, or asking big questions about how life fits together. Remembering small everyday details alongside broad plans keeps adventures reliable and kind.",
+    "moon": "A Sagittarius Moon needs breathing room, fresh air, and an open horizon whenever daily routine feels cramped. Heavy gloom lifts quickest when you step outside, laugh at small absurdities, or learn something new. Staying present for quiet, difficult feelings alongside optimism keeps everyday empathy grounded.",
+    "rising": "Sagittarius Rising often strikes others as breezy, outspoken, and eager to explore what lies right around the next bend. Your blunt honesty usually comes with good humor rather than any malice. Pausing briefly before speaking candidly off the cuff helps big, lively ideas land kindly.",
+    "keywords": ["exploration", "candor", "breadth"]
+  },
+  {
+    "name": "Capricorn",
+    "element": "Earth",
+    "mode": "Cardinal",
+    "ruler": "Saturn",
+    "sun": "In astrology tradition, Capricorn Sun reflects patient ambition, dry wit, and respect for things built carefully over real time. You tend to take commitments seriously and prefer plain competence over flash. Allowing yourself rest and unscheduled play reminds you that your worth is not only output.",
+    "moon": "With a Capricorn Moon, feelings often stay tucked behind practical composure while you focus on keeping everyone else steady. You may show affection through reliable help rather than dramatic speeches. Letting trusted people see when you feel tired invites mutual care instead of solitary duty.",
+    "rising": "Capricorn Rising gives an impression of quiet capability, measured pacing, and mature self-possession even inside chaotic rooms. Others often hand you responsibility early because you look steady under everyday pressure. Softening strict expectations of yourself gradually leaves comfortable space for ordinary warmth and easy company.",
+    "keywords": ["endurance", "stewardship", "realism"]
+  },
+  {
+    "name": "Aquarius",
+    "element": "Air",
+    "mode": "Fixed",
+    "ruler": "Saturn",
+    "sun": "Traditional astrology associates Aquarius Sun with independent thinking, civic care, and noticing patterns nobody else has questioned yet. You value honest friendship, clear fairness, and room to think outside stale conventions. Keeping warm personal connection alongside your big ideals keeps thoughtful detachment from turning chilly.",
+    "moon": "An Aquarius Moon often steps back slightly to observe feelings from a wider angle before reacting. You feel most at ease when given mental space and friends who respect odd personal quirks. Checking in with simple physical sensations keeps cool perspective connected to your heart.",
+    "rising": "Aquarius Rising tends to come across as observant, friendly yet unhurriedly independent, and quietly original in personal style or thought. People often notice you questioning standard habits calmly without ever raising your voice. Showing ordinary human vulnerability now and then warmly softens cool first impressions.",
+    "keywords": ["independence", "perspective", "kinship"]
+  },
+  {
+    "name": "Pisces",
+    "element": "Water",
+    "mode": "Mutable",
+    "ruler": "Jupiter",
+    "sun": "In astrology tradition, Pisces Sun points to gentle imagination, porous empathy, and quiet kinship with music, dreams, and unspoken moods. You often understand how someone else feels before they find clear words. Grounding your days with simple routines protects sensitive attention from drifting into overwhelm.",
+    "moon": "With a Pisces Moon, emotional boundaries can feel soft, picking up joy and fatigue from crowded rooms very easily. Music, quiet water, and unhurried sleep replenish your tired spirits quickly. Learning to ask gently what belongs to you versus someone else keeps your compassion steady.",
+    "rising": "Pisces Rising greets the world softly, with adaptable mannerisms and a dreamy attentiveness that puts anxious people right at ease. Others may project private hopes onto your quiet expression without checking with you first. Clear daily habits and plain personal boundaries help you stay anchored.",
+    "keywords": ["empathy", "imagination", "gentleness"]
+  }
+]
